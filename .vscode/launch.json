@@ -1,0 +1,32 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "🚀 Hidden Corners (Dev)",
+            "request": "launch",
+            "type": "dart",
+            "program": "lib/main.dart",
+            "args": [
+                "--dart-define=FLAVOR=development"
+            ]
+        },
+        {
+            "name": "🧪 Hidden Corners (Staging)",
+            "request": "launch",
+            "type": "dart",
+            "program": "lib/main.dart",
+            "args": [
+                "--dart-define=FLAVOR=staging"
+            ]
+        },
+        {
+            "name": "🔥 Hidden Corners (Production)",
+            "request": "launch",
+            "type": "dart",
+            "program": "lib/main.dart",
+            "args": [
+                "--dart-define=FLAVOR=production"
+            ]
+        }
+    ]
+}

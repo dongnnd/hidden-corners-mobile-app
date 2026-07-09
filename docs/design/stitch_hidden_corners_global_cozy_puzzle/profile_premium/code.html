@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
+<title>Hidden Corners - Premium Profile</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@100..900&display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "tertiary-container": "#f3ffd5",
+                      "surface-container-lowest": "#ffffff",
+                      "on-error": "#ffffff",
+                      "primary": "#615e59",
+                      "error": "#ba1a1a",
+                      "on-surface-variant": "#4a463f",
+                      "surface": "#fdf8f7",
+                      "on-tertiary-container": "#5b7d11",
+                      "on-secondary-container": "#752817",
+                      "primary-fixed-dim": "#cbc6bf",
+                      "surface-container-low": "#f7f3f1",
+                      "secondary-fixed-dim": "#ffb4a3",
+                      "primary-fixed": "#e7e2db",
+                      "on-primary-container": "#76726d",
+                      "tertiary-fixed": "#c8f17a",
+                      "on-tertiary-fixed": "#131f00",
+                      "on-tertiary": "#ffffff",
+                      "on-error-container": "#93000a",
+                      "surface-container-high": "#ebe7e6",
+                      "outline": "#7b776e",
+                      "on-secondary-fixed": "#3d0600",
+                      "tertiary-fixed-dim": "#add461",
+                      "surface-container": "#f1edec",
+                      "on-surface": "#1c1b1b",
+                      "on-primary-fixed-variant": "#494642",
+                      "background": "#fdf8f7",
+                      "surface-dim": "#ddd9d8",
+                      "surface-container-highest": "#e6e2e0",
+                      "on-secondary": "#ffffff",
+                      "on-tertiary-fixed-variant": "#364e00",
+                      "on-primary-fixed": "#1d1b17",
+                      "inverse-primary": "#cbc6bf",
+                      "on-primary": "#ffffff",
+                      "error-container": "#ffdad6",
+                      "secondary-container": "#fd9077",
+                      "surface-bright": "#fdf8f7",
+                      "tertiary": "#496800",
+                      "on-background": "#1c1b1b",
+                      "inverse-surface": "#31302f",
+                      "surface-tint": "#615e59",
+                      "surface-variant": "#e6e2e0",
+                      "outline-variant": "#ccc6bc",
+                      "secondary": "#9b4430",
+                      "secondary-fixed": "#ffdad2",
+                      "primary-container": "#fff9f2",
+                      "inverse-on-surface": "#f4f0ee",
+                      "on-secondary-fixed-variant": "#7c2d1b",
+                      "gold": "#D4AF37"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "safe-area": "20px",
+                      "unit": "4px",
+                      "sm": "8px",
+                      "md": "16px",
+                      "lg": "24px",
+                      "xl": "32px",
+                      "xs": "4px",
+                      "gutter": "16px"
+              },
+              "fontFamily": {
+                      "label-lg": ["Plus Jakarta Sans"],
+                      "button-text": ["Plus Jakarta Sans"],
+                      "headline-sm": ["Plus Jakarta Sans"],
+                      "headline-md": ["Plus Jakarta Sans"],
+                      "label-md": ["Plus Jakarta Sans"],
+                      "display-lg": ["Plus Jakarta Sans"],
+                      "body-md": ["Plus Jakarta Sans"],
+                      "body-lg": ["Plus Jakarta Sans"]
+              },
+              "fontSize": {
+                      "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "700"}],
+                      "button-text": ["18px", {"lineHeight": "24px", "fontWeight": "800"}],
+                      "headline-sm": ["20px", {"lineHeight": "28px", "fontWeight": "700"}],
+                      "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                      "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "700"}],
+                      "display-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "500"}],
+                      "body-lg": ["18px", {"lineHeight": "26px", "fontWeight": "500"}]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .premium-shimmer {
+            background: linear-gradient(90deg, #D4AF37 0%, #F5E050 50%, #D4AF37 100%);
+            background-size: 200% auto;
+            animation: shimmer 3s linear infinite;
+        }
+        @keyframes shimmer {
+            to { background-position: 200% center; }
+        }
+        .squishy-press:active {
+            transform: translateY(2px);
+            box-shadow: none !important;
+        }
+        body {
+            background-color: #fdf8f7;
+            -webkit-tap-highlight-color: transparent;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-body-md text-on-surface select-none">
+<!-- Top AppBar -->
+<header class="bg-background shadow-sm flex justify-between items-center px-gutter py-md w-full top-0 sticky z-50">
+<button class="hover:bg-surface-container-low transition-colors active:scale-95 duration-200 p-2 rounded-full">
+<span class="material-symbols-outlined text-primary">settings</span>
+</button>
+<h1 class="font-display-lg text-display-lg text-secondary">Hidden Corners</h1>
+<button class="hover:bg-surface-container-low transition-colors active:scale-95 duration-200 p-2 rounded-full">
+<span class="material-symbols-outlined text-primary">monetization_on</span>
+</button>
+</header>
+<main class="pb-32 px-gutter space-y-lg pt-lg">
+<!-- User Summary -->
+<section class="flex flex-col items-center text-center space-y-md">
+<div class="relative">
+<div class="w-24 h-24 rounded-full border-4 border-secondary-fixed overflow-hidden shadow-md">
+<img class="w-full h-full object-cover" data-alt="A warm and illustrative portrait of a person in a cozy knitted sweater, with a soft bokeh background of a sunlit garden and library. The lighting is soft and golden, matching the cozy premium aesthetic with rich textures and a meditative atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAWogucehx2z-VdDdrQGmws9TREwvlT2IO1BPhleRZ8-4tIO9pa_VKDnpO6e3UAbkysO1pWixtXf43DCpOl2PAc7t07qojMVewoNn7yK7xRssr5Ev1ZoRGJnjOSKtevOngNMZH5zeoQmQt5ytHkjONWT6jUxjzw8LyHIDllp3qSEXAJKGwuaVTNqW4BWE1txetDODSK8kWmm6vWALMpakWmyNcA53DmLVSRZcmEcyYzNDbaWBlZgELPVziy9Ojql3xGZGUk4sk-eOs"/>
+</div>
+<div class="absolute -bottom-1 -right-1 bg-secondary text-on-secondary w-8 h-8 rounded-full flex items-center justify-center shadow-md">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</div>
+</div>
+<div class="space-y-unit">
+<div class="flex items-center justify-center gap-sm">
+<h2 class="font-headline-md text-headline-md">Julian Thorne</h2>
+<span class="premium-shimmer text-white text-[10px] font-bold px-2 py-0.5 rounded-full shadow-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]" style="font-variation-settings: 'FILL' 1;">star</span>
+                        PREMIUM
+                    </span>
+</div>
+<p class="font-body-md text-on-surface-variant italic">Seeker of Hidden Truths</p>
+</div>
+</section>
+<!-- Stats Bento Grid -->
+<section class="grid grid-cols-2 gap-md">
+<div class="bg-surface-container-low p-md rounded-xl border border-outline-variant shadow-sm flex flex-col justify-between h-28">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">auto_stories</span>
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant uppercase">Chapters</p>
+<p class="font-headline-sm text-headline-sm">12 / 24</p>
+</div>
+</div>
+<div class="bg-surface-container-low p-md rounded-xl border border-outline-variant shadow-sm flex flex-col justify-between h-28">
+<span class="material-symbols-outlined text-tertiary" style="font-variation-settings: 'FILL' 1;">emoji_events</span>
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant uppercase">Achievements</p>
+<p class="font-headline-sm text-headline-sm">84%</p>
+</div>
+</div>
+</section>
+<!-- Premium Active Card -->
+<section class="relative overflow-hidden bg-primary-container border border-gold/30 rounded-2xl p-lg shadow-sm">
+<!-- Decorative Background Element -->
+<div class="absolute -top-12 -right-12 w-32 h-32 bg-gold/10 rounded-full blur-2xl"></div>
+<div class="relative z-10 flex flex-col items-start space-y-md">
+<div class="flex items-center gap-md">
+<div class="bg-gold/20 p-2 rounded-lg">
+<span class="material-symbols-outlined text-gold" style="font-variation-settings: 'FILL' 1;">workspace_premium</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-primary-fixed">Premium Active</h3>
+<p class="font-body-md text-on-primary-fixed-variant">Supporting the journey.</p>
+</div>
+</div>
+<p class="font-body-md text-on-surface-variant leading-relaxed">
+                    Thank you for supporting Hidden Corners. Your premium membership helps us create new stories and hidden wonders every month.
+                </p>
+<div class="flex flex-wrap gap-sm pt-unit">
+<span class="bg-surface-container-highest/50 px-3 py-1 rounded-full text-label-md text-on-surface-variant">Unlimited Hints</span>
+<span class="bg-surface-container-highest/50 px-3 py-1 rounded-full text-label-md text-on-surface-variant">Exclusive Music</span>
+<span class="bg-surface-container-highest/50 px-3 py-1 rounded-full text-label-md text-on-surface-variant">Early Access</span>
+</div>
+</div>
+</section>
+<!-- Collection Highlights -->
+<section class="space-y-md">
+<div class="flex justify-between items-end">
+<h3 class="font-headline-sm text-headline-sm">Latest Findings</h3>
+<button class="font-label-lg text-label-lg text-secondary">See Gallery</button>
+</div>
+<div class="flex gap-md overflow-x-auto pb-2 -mx-gutter px-gutter no-scrollbar">
+<!-- Collection Item 1 -->
+<div class="flex-shrink-0 w-32 space-y-sm">
+<div class="w-32 h-32 bg-surface-container-low rounded-xl border border-outline-variant flex items-center justify-center p-md shadow-sm">
+<img class="w-full h-full object-contain" data-alt="A detailed digital illustration of a vintage hand-crafted brass compass on a velvet cushion. Soft, warm lighting emphasizes the tactile metal texture and intricate engravings. Part of a cozy premium game collection interface." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCNS8OutW6MCW4oRbC2z6Tb04lbko7-q9ZGg5O5ALVLiHkRnWQZOcQ_lh7dBge4pkWTUe9nRW4-v0CzywHquzQe6c7rJBl5SNky6-iId1nPVN-FRMhcd8TBlM7pyB9dSUysEqqtcroeyutyFRuqA4-tB-N__YnnENWJfyZDCPaV7JWd2MasesOzUSDyrz46D2t4VMs_0XQ3EmGJqOoJoHO0E4kATDbcVn_PoVnOPXeYWrruRMHjkX6mxhd52iGHOGTxXto7IDv5ATQ"/>
+</div>
+<p class="font-label-md text-label-md text-center">Aged Compass</p>
+</div>
+<!-- Collection Item 2 -->
+<div class="flex-shrink-0 w-32 space-y-sm">
+<div class="w-32 h-32 bg-surface-container-low rounded-xl border border-outline-variant flex items-center justify-center p-md shadow-sm">
+<img class="w-full h-full object-contain" data-alt="A delicate porcelain teacup with intricate floral patterns, resting on a rustic wooden table under soft window light. High-end illustrative style with a meditative and warm atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9QeM2H4mobNWmfFExK_T2aFTLJtyNtcDXNX1AKs_jE7f06aEOxnpZksfyuFKrTxISF0-3rlP4cfpAxDUDjXIwFRmflIGykr7m0dQVix7P2HuweXOAKH_g1QJhdOeFft_K3XhV0korJXhgxDul6fw0pdbpvJT9z3_G1reukPsHwngMrd4fBQzT-eP6OGo1uSAUtobzkG6Gs86xvQ7mmafaIctw4TpUyiQan4ZhnjgjI9a-FSYcN9RVqa1a23yYpgg_DnnBhApD3mU"/>
+</div>
+<p class="font-label-md text-label-md text-center">Rose Teacup</p>
+</div>
+<!-- Collection Item 3 -->
+<div class="flex-shrink-0 w-32 space-y-sm">
+<div class="w-32 h-32 bg-surface-container-low rounded-xl border border-outline-variant flex items-center justify-center p-md shadow-sm">
+<img class="w-full h-full object-contain" data-alt="A small leather-bound journal with a silver latch, glowing softly under candlelight. Warm cream tones and rich brown shadows consistent with the game's cozy premium design language." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjjc3eEwp1TizSCAuqe02AbhM-g8B3aT_EdlnFKdheQ-JpXQhADmg96dMT3eAEo1m5a4aX9gTKXYBv4GjJ83tx2suJt36EUVH7Ifzn6u4g8dRy47zm7hy7CJZXDxW9e1BYtUGjX4Yv-UposKTwvlWP36t3cKbCho_pmlHsbd5uFmNLY-SmwZ6h5B3E7bTelK4v1marCwihPAs60FSCcP3mR-8UxlNFl44SrfsZWtmdtDSQeWe2S3OsWVyM8myRLJewcZEJb7sQt64"/>
+</div>
+<p class="font-label-md text-label-md text-center">Old Diary</p>
+</div>
+</div>
+</section>
+<!-- Settings List -->
+<section class="bg-surface-container-low rounded-2xl overflow-hidden border border-outline-variant divide-y divide-outline-variant/30">
+<div class="flex items-center justify-between p-md hover:bg-surface-container-high transition-colors active:bg-surface-container-highest cursor-pointer">
+<div class="flex items-center gap-md">
+<span class="material-symbols-outlined text-primary">notifications</span>
+<span class="font-body-lg text-body-lg">Notifications</span>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant">chevron_right</span>
+</div>
+<div class="flex items-center justify-between p-md hover:bg-surface-container-high transition-colors active:bg-surface-container-highest cursor-pointer">
+<div class="flex items-center gap-md">
+<span class="material-symbols-outlined text-primary">volume_up</span>
+<span class="font-body-lg text-body-lg">Sound & Music</span>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant">chevron_right</span>
+</div>
+<div class="flex items-center justify-between p-md hover:bg-surface-container-high transition-colors active:bg-surface-container-highest cursor-pointer">
+<div class="flex items-center gap-md">
+<span class="material-symbols-outlined text-primary">cloud_done</span>
+<span class="font-body-lg text-body-lg">Cloud Save</span>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant">chevron_right</span>
+</div>
+<div class="flex items-center justify-between p-md hover:bg-surface-container-high transition-colors active:bg-surface-container-highest cursor-pointer">
+<div class="flex items-center gap-md">
+<span class="material-symbols-outlined text-error">logout</span>
+<span class="font-body-lg text-body-lg text-error">Logout</span>
+</div>
+</div>
+</section>
+</main>
+<!-- Bottom Navigation -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-sm pb-safe pt-sm bg-surface-container-low shadow-lg rounded-t-xl border-t border-outline-variant">
+<button class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-high transition-all active:scale-90 duration-150 ease-in-out p-2 rounded-full">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-md text-label-md">Home</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-high transition-all active:scale-90 duration-150 ease-in-out p-2 rounded-full">
+<span class="material-symbols-outlined">auto_stories</span>
+<span class="font-label-md text-label-md">Chapters</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-high transition-all active:scale-90 duration-150 ease-in-out p-2 rounded-full">
+<span class="material-symbols-outlined">grid_view</span>
+<span class="font-label-md text-label-md">Collection</span>
+</button>
+<!-- Profile Active State -->
+<button class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-full px-lg py-unit active:scale-90 duration-150 ease-in-out">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">person</span>
+<span class="font-label-md text-label-md">Profile</span>
+</button>
+</nav>
+<script>
+        // Simple micro-interaction for cards
+        document.querySelectorAll('.squishy-press').forEach(button => {
+            button.addEventListener('mousedown', () => {
+                button.style.transform = 'scale(0.98)';
+            });
+            button.addEventListener('mouseup', () => {
+                button.style.transform = 'scale(1)';
+            });
+            button.addEventListener('mouseleave', () => {
+                button.style.transform = 'scale(1)';
+            });
+        });
+    </script>
+</body></html>

@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/>
+<title>Memory Book - Collection</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "background": "#fdf8f7",
+                      "tertiary": "#496800",
+                      "surface-tint": "#615e59",
+                      "on-primary-fixed": "#1d1b17",
+                      "on-tertiary-container": "#5b7d11",
+                      "on-surface-variant": "#4a463f",
+                      "inverse-surface": "#31302f",
+                      "surface-container-high": "#ebe7e6",
+                      "error-container": "#ffdad6",
+                      "surface-container": "#f1edec",
+                      "on-secondary-container": "#752817",
+                      "primary-fixed-dim": "#cbc6bf",
+                      "secondary": "#9b4430",
+                      "on-error": "#ffffff",
+                      "secondary-fixed": "#ffdad2",
+                      "secondary-container": "#fd9077",
+                      "on-primary-container": "#76726d",
+                      "primary-container": "#fff9f2",
+                      "on-secondary-fixed-variant": "#7c2d1b",
+                      "tertiary-fixed": "#c8f17a",
+                      "secondary-fixed-dim": "#ffb4a3",
+                      "error": "#ba1a1a",
+                      "tertiary-fixed-dim": "#add461",
+                      "surface-container-lowest": "#ffffff",
+                      "outline-variant": "#ccc6bc",
+                      "surface-container-low": "#f7f3f1",
+                      "on-tertiary-fixed": "#131f00",
+                      "inverse-on-surface": "#f4f0ee",
+                      "tertiary-container": "#f3ffd5",
+                      "surface-bright": "#fdf8f7",
+                      "primary": "#615e59",
+                      "on-primary-fixed-variant": "#494642",
+                      "on-tertiary-fixed-variant": "#364e00",
+                      "primary-fixed": "#e7e2db",
+                      "surface-dim": "#ddd9d8",
+                      "outline": "#7b776e",
+                      "on-tertiary": "#ffffff",
+                      "on-secondary-fixed": "#3d0600",
+                      "on-background": "#1c1b1b",
+                      "on-secondary": "#ffffff",
+                      "surface-variant": "#e6e2e0",
+                      "inverse-primary": "#cbc6bf",
+                      "surface-container-highest": "#e6e2e0",
+                      "surface": "#fdf8f7",
+                      "on-surface": "#1c1b1b",
+                      "on-error-container": "#93000a",
+                      "on-primary": "#ffffff"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "xs": "4px",
+                      "unit": "4px",
+                      "safe-area": "20px",
+                      "xl": "32px",
+                      "lg": "24px",
+                      "sm": "8px",
+                      "md": "16px",
+                      "gutter": "16px"
+              },
+              "fontFamily": {
+                      "headline-sm": ["Plus Jakarta Sans"],
+                      "button-text": ["Plus Jakarta Sans"],
+                      "label-md": ["Plus Jakarta Sans"],
+                      "label-lg": ["Plus Jakarta Sans"],
+                      "body-md": ["Plus Jakarta Sans"],
+                      "body-lg": ["Plus Jakarta Sans"],
+                      "display-lg": ["Plus Jakarta Sans"],
+                      "headline-md": ["Plus Jakarta Sans"]
+              },
+              "fontSize": {
+                      "headline-sm": ["20px", {"lineHeight": "28px", "fontWeight": "700"}],
+                      "button-text": ["18px", {"lineHeight": "24px", "fontWeight": "800"}],
+                      "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "700"}],
+                      "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "700"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "500"}],
+                      "body-lg": ["18px", {"lineHeight": "26px", "fontWeight": "500"}],
+                      "display-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                      "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "700"}]
+              }
+            }
+          }
+        }
+    </script>
+<style>
+        body {
+            -webkit-tap-highlight-color: transparent;
+            background-color: theme('colors.background');
+            background-image: radial-gradient(theme('colors.surface-variant') 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .collection-card {
+            box-shadow: 0 4px 12px rgba(139, 94, 60, 0.05), inset 0 1px 0 rgba(255,255,255,0.8);
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        .paper-texture {
+            background-image: url('data:image/svg+xml;utf8,<svg width="100" height="100" xmlns="http://www.w3.org/2000/svg"><filter id="noise"><feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="4" stitchTiles="stitch"/></filter><rect width="100%" height="100%" filter="url(%23noise)" opacity="0.05"/></svg>');
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="text-on-background min-h-screen pb-24 font-body-md">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-gutter bg-transparent w-full top-0 px-md py-sm">
+<button aria-label="Settings" class="w-[44px] h-[44px] flex items-center justify-center text-primary hover:opacity-80 scale-95 transition-transform">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+</button>
+<h1 class="font-headline-md text-headline-md text-secondary tracking-tight">Memory Book</h1>
+<button aria-label="Stars" class="w-[44px] h-[44px] flex items-center justify-center text-primary hover:opacity-80 scale-95 transition-transform">
+<span class="material-symbols-outlined" data-icon="stars">stars</span>
+</button>
+</header>
+<!-- Main Content -->
+<main class="pt-[80px] px-gutter max-w-lg mx-auto w-full">
+<div class="mb-lg text-center">
+<p class="font-body-md text-body-md text-on-surface-variant max-w-[280px] mx-auto italic opacity-90">Collect hidden memories from every chapter.</p>
+</div>
+<!-- Filter Tabs -->
+<div class="flex overflow-x-auto hide-scrollbar gap-sm mb-lg px-2 -mx-2 pb-2">
+<button class="flex-shrink-0 px-md py-[6px] rounded-full bg-secondary text-on-secondary font-label-md text-label-md shadow-sm transition-transform active:scale-95">All</button>
+<button class="flex-shrink-0 px-md py-[6px] rounded-full bg-surface-container-high text-on-surface-variant font-label-md text-label-md transition-transform active:scale-95">Kitchen</button>
+<button class="flex-shrink-0 px-md py-[6px] rounded-full bg-surface-container-high text-on-surface-variant font-label-md text-label-md transition-transform active:scale-95">Library</button>
+<button class="flex-shrink-0 px-md py-[6px] rounded-full bg-surface-container-high text-on-surface-variant font-label-md text-label-md transition-transform active:scale-95">Coffee</button>
+<button class="flex-shrink-0 px-md py-[6px] rounded-full bg-surface-container-high text-on-surface-variant font-label-md text-label-md transition-transform active:scale-95">Travel</button>
+</div>
+<!-- Collection Grid -->
+<div class="grid grid-cols-2 md:grid-cols-3 gap-md">
+<!-- Unlocked Item 1 -->
+<div class="collection-card bg-surface-container-lowest rounded-xl p-3 relative aspect-square flex flex-col justify-between group cursor-pointer transition-transform hover:-translate-y-1">
+<div class="paper-texture absolute inset-0 rounded-xl pointer-events-none"></div>
+<div class="w-full h-[60%] rounded-lg overflow-hidden bg-surface-variant relative flex items-center justify-center">
+<img class="w-full h-full object-cover mix-blend-multiply opacity-90" data-alt="A macro, illustrative shot of an ornate antique brass key resting on soft, warm cream textured paper. The lighting is soft and golden, casting a gentle, natural shadow that gives the key physical depth and a skeuomorphic feel. The aesthetic is cozy premium, resembling high-end stationery or a beautifully crafted tactile object. Colors focus on rich golds, warm browns, and pristine whites." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5kY_RDly2a59UzieCK6LLdGJqn61zPWDewJxoEHD5bewHb4dwW2YI1xMVC-gj2RM3QC7Akm9_bdJhwASGQB2oAb1R2Z4mwD53EcAdO7t6QOcpDbLxzGBd2e3jYAGEo-Nl6b-AMDBQQbwlMJr3epNiSptjmXVgZu0a8Y_eSKEYRkuIVCgT0h_hl0ddegG17z3ynr434AsNeGEyu45_LwaZ5Ncuh_6EF-Bqso_JLZXGcEp6tLZmxE2GsdhYbdXSBrxL7VmOEDjcG8U"/>
+</div>
+<div class="mt-2 text-center">
+<h3 class="font-label-md text-label-md text-on-background">Brass Key</h3>
+<p class="font-body-md text-[10px] text-on-surface-variant mt-1 line-clamp-1">Found in the hallway</p>
+</div>
+</div>
+<!-- Unlocked Item 2 -->
+<div class="collection-card bg-surface-container-lowest rounded-xl p-3 relative aspect-square flex flex-col justify-between group cursor-pointer transition-transform hover:-translate-y-1">
+<div class="paper-texture absolute inset-0 rounded-xl pointer-events-none"></div>
+<div class="w-full h-[60%] rounded-lg overflow-hidden bg-surface-variant relative flex items-center justify-center">
+<img class="w-full h-full object-cover mix-blend-multiply opacity-90" data-alt="A vintage, slightly weathered recipe card with elegant handwritten cursive text, resting on a clean, soft beige surface. A subtle, natural drop shadow gives the card a physical, tactile presence. The lighting is warm and ambient, evocative of a sunny kitchen morning. The style is modern minimalist mixed with skeuomorphic illustrative details, utilizing warm terracotta and cream tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5AyRiR9iAelBbMwmT-XEj_9Wv_U39ccTzIlL5JFOv-1ScKWa3hfULO_2kvjGV5DB4RTjaXQ4Uz5cArZTxYCXwWQUwhdgvcIgpMUC0qgFpsB0fsiARf4WiNRSkYX-rYOz7Md3tvKg1RU2wZ3Me6k7Rz49p2srvuzkJmMk9x-hKyzrs8zAwXoUVs6Jt4JOv9dkUII2Bnd1WhOrWj_Vrj83NF7UoecodRehvBn4jr439JELvFfcHaGb28dP6CBueYb-TsQGguBhf-c4"/>
+</div>
+<div class="mt-2 text-center">
+<h3 class="font-label-md text-label-md text-on-background">Recipe Card</h3>
+<p class="font-body-md text-[10px] text-on-surface-variant mt-1 line-clamp-1">Grandma's secret</p>
+</div>
+</div>
+<!-- Locked Item 1 -->
+<div class="collection-card bg-surface-container-low rounded-xl p-3 relative aspect-square flex flex-col justify-between opacity-70 border border-outline-variant/30">
+<div class="w-full h-[60%] rounded-lg overflow-hidden bg-surface-container relative flex items-center justify-center">
+<span class="material-symbols-outlined text-[40px] text-outline opacity-40" data-icon="lock">lock</span>
+</div>
+<div class="mt-2 text-center">
+<h3 class="font-label-md text-label-md text-on-surface-variant">Unknown</h3>
+<p class="font-body-md text-[10px] text-secondary mt-1 font-medium">Find in Ch. 3</p>
+</div>
+</div>
+<!-- Locked Item 2 -->
+<div class="collection-card bg-surface-container-low rounded-xl p-3 relative aspect-square flex flex-col justify-between opacity-70 border border-outline-variant/30">
+<div class="w-full h-[60%] rounded-lg overflow-hidden bg-surface-container relative flex items-center justify-center">
+<span class="material-symbols-outlined text-[40px] text-outline opacity-40" data-icon="lock">lock</span>
+</div>
+<div class="mt-2 text-center">
+<h3 class="font-label-md text-label-md text-on-surface-variant">Unknown</h3>
+<p class="font-body-md text-[10px] text-secondary mt-1 font-medium">Find in Ch. 3</p>
+</div>
+</div>
+</div>
+<!-- Progress Indicator -->
+<div class="mt-xl bg-surface-container-lowest p-md rounded-xl collection-card">
+<div class="flex justify-between items-center mb-sm">
+<span class="font-label-md text-label-md text-on-background">Kitchen Memories</span>
+<span class="font-label-md text-label-md text-secondary">2/12</span>
+</div>
+<div class="w-full h-2 bg-surface-variant rounded-full overflow-hidden">
+<div class="h-full bg-secondary w-1/6 rounded-full"></div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-safe h-16 bg-surface-container-low dark:bg-surface-container-lowest fixed bottom-0 w-full rounded-t-xl bg-surface-container-low shadow-[0_-4px_12px_rgba(139,94,60,0.1)] shadow-lg md:hidden">
+<button class="w-[72px] flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-variant/50 active:scale-90 transition-all duration-200">
+<div class="w-16 h-8 flex items-center justify-center rounded-xl mb-1">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+</div>
+<span class="font-label-md text-[10px] tracking-wide">Home</span>
+</button>
+<button class="w-[72px] flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-variant/50 active:scale-90 transition-all duration-200">
+<div class="w-16 h-8 flex items-center justify-center rounded-xl mb-1">
+<span class="material-symbols-outlined" data-icon="auto_stories">auto_stories</span>
+</div>
+<span class="font-label-md text-[10px] tracking-wide">Chapters</span>
+</button>
+<button class="w-[72px] flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-variant/50 active:scale-90 transition-all duration-200">
+<div class="w-16 h-8 flex items-center justify-center rounded-xl mb-1 flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-xl px-4 py-1">
+<span class="material-symbols-outlined" data-icon="grid_view" data-weight="fill" style="font-variation-settings: 'FILL' 1;">grid_view</span>
+</div>
+<span class="font-label-md text-[10px] tracking-wide font-bold text-on-secondary-container">Collection</span>
+</button>
+<button class="w-[72px] flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-variant/50 active:scale-90 transition-all duration-200">
+<div class="w-16 h-8 flex items-center justify-center rounded-xl mb-1">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+</div>
+<span class="font-label-md text-[10px] tracking-wide">Profile</span>
+</button>
+</nav>
+</body></html>

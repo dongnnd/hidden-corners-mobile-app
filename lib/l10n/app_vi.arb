@@ -1,0 +1,113 @@
+{
+  "appName": "Hidden Corners",
+  "startupTitle": "Đang mở những góc nhỏ ấm áp",
+  "startupSubtitle": "Đang khôi phục hồ sơ nhà thám hiểm và chuẩn bị các chương tìm đồ vật ẩn.",
+  "loginTitle": "Bắt đầu khám phá",
+  "loginSubtitle": "Đăng nhập hồ sơ demo để xem game shell Hidden Corners.",
+  "emailLabel": "Email",
+  "passwordLabel": "Mật khẩu",
+  "signIn": "Đăng nhập",
+  "invalidEmail": "Hãy nhập địa chỉ email hợp lệ.",
+  "invalidPassword": "Mật khẩu phải có ít nhất 8 ký tự.",
+  "demoCredentialsTitle": "Tài khoản demo",
+  "demoCredentialsBody": "Dùng {email} / {password} để vào bản demo cozy.",
+  "@demoCredentialsBody": {
+    "placeholders": {
+      "email": {},
+      "password": {}
+    }
+  },
+  "unauthorizedError": "Thông tin đăng nhập không đúng với nhà thám hiểm demo.",
+  "networkError": "Không thể hoàn thành yêu cầu. Vui lòng thử lại.",
+  "storageError": "Có lỗi khi đọc dữ liệu cục bộ.",
+  "firebaseError": "Firebase chưa sẵn sàng cho môi trường này.",
+  "unknownError": "Đã xảy ra lỗi ngoài dự kiến.",
+  "homeTitle": "Hidden Corners",
+  "homeSubtitle": "Khám phá scene cozy, tìm đồ vật ẩn và sưu tầm những ký ức nhỏ.",
+  "signedInAs": "Đang nhập với tên {name}",
+  "@signedInAs": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "currentFlavor": "Môi trường hiện tại",
+  "currentApiUrl": "API base URL",
+  "currentFirebaseState": "Trạng thái Firebase",
+  "firebaseDisabled": "Đang tắt cho đến khi có config thật",
+  "signOut": "Đăng xuất",
+  "sampleChecklistTitle": "Nền tảng game",
+  "sampleChecklistBody": "Home, chapters, collection, profile, auth shell, Riverpod, Go Router, Dio, secure storage, flavors và localization.",
+  "onboardingSkip": "Bỏ qua",
+  "onboardingNext": "Tiếp theo",
+  "onboardingStartPlaying": "Bắt đầu chơi",
+  "onboardingExploreTitle": "Khám phá thế giới ẩn giấu ấm áp",
+  "onboardingExploreBody": "Tìm đồ vật ẩn trong những cảnh minh họa đẹp mắt từ khắp nơi trên thế giới.",
+  "onboardingModesTitle": "Thư giãn hoặc thử thách bản thân",
+  "onboardingModesBody": "Chơi Relax Mode để khám phá nhẹ nhàng hoặc Challenge Mode cho trải nghiệm puzzle nhanh hơn.",
+  "onboardingCollectTitle": "Sưu tầm ký ức và mở khóa chương",
+  "onboardingCollectBody": "Giành sao, thu thập vật phẩm đáng yêu và mở khóa những địa điểm cozy mới.",
+  "onboardingRelaxModeLabel": "CHẾ ĐỘ THƯ GIÃN",
+  "onboardingChallengeModeLabel": "THỬ THÁCH",
+  "navHome": "Trang chủ",
+  "navChapters": "Chương",
+  "navCollection": "Bộ sưu tập",
+  "navProfile": "Hồ sơ",
+  "homeContinuePlaying": "Tiếp tục chơi",
+  "homePlay": "Chơi",
+  "homeObjectsFound": "Đồ vật đã tìm",
+  "homeLevelBadge": "Cấp {level}",
+  "@homeLevelBadge": {
+    "placeholders": {
+      "level": {
+        "type": "int"
+      }
+    }
+  },
+  "homeCoffeeShopTitle": "Quán cà phê",
+  "homeTodaysGoal": "Mục tiêu hôm nay",
+  "homeFindObjectsToday": "Tìm 15 đồ vật hôm nay",
+  "homeProgress": "Tiến độ",
+  "homeProgressValue": "{current}/{total}",
+  "@homeProgressValue": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "homeRewardCoins": "+{amount}",
+  "@homeRewardCoins": {
+    "placeholders": {
+      "amount": {
+        "type": "int"
+      }
+    }
+  },
+  "homeDailyChallenge": "Thử thách hàng ngày",
+  "homeFindBlueTeacups": "Tìm 5 tách trà xanh dương",
+  "homePlayDaily": "Chơi hôm nay",
+  "homeStreakReward": "Phần thưởng chuỗi ngày",
+  "homeStreakDay": "Ngày {day}",
+  "@homeStreakDay": {
+    "placeholders": {
+      "day": {
+        "type": "int"
+      }
+    }
+  },
+  "homeFeaturedChapter": "Chương nổi bật",
+  "homeParisBakeryTitle": "Tiệm bánh Paris",
+  "homeUnlock": "Mở khóa",
+  "homeUnlockCost": "{amount}",
+  "@homeUnlockCost": {
+    "placeholders": {
+      "amount": {
+        "type": "int"
+      }
+    }
+  },
+  "homeSettingsTooltip": "Cài đặt"
+}

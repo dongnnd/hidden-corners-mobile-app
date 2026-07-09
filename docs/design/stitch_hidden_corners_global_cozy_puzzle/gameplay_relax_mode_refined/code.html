@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/>
+<title>Hidden Corners - Gameplay</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "background": "#fdf8f7",
+                    "tertiary": "#496800",
+                    "surface-tint": "#615e59",
+                    "on-primary-fixed": "#1d1b17",
+                    "on-tertiary-container": "#5b7d11",
+                    "on-surface-variant": "#4a463f",
+                    "inverse-surface": "#31302f",
+                    "surface-container-high": "#ebe7e6",
+                    "error-container": "#ffdad6",
+                    "surface-container": "#f1edec",
+                    "on-secondary-container": "#752817",
+                    "primary-fixed-dim": "#cbc6bf",
+                    "secondary": "#9b4430",
+                    "on-error": "#ffffff",
+                    "secondary-fixed": "#ffdad2",
+                    "secondary-container": "#fd9077",
+                    "on-primary-container": "#76726d",
+                    "primary-container": "#fff9f2",
+                    "on-secondary-fixed-variant": "#7c2d1b",
+                    "tertiary-fixed": "#c8f17a",
+                    "secondary-fixed-dim": "#ffb4a3",
+                    "error": "#ba1a1a",
+                    "tertiary-fixed-dim": "#add461",
+                    "surface-container-lowest": "#ffffff",
+                    "outline-variant": "#ccc6bc",
+                    "surface-container-low": "#f7f3f1",
+                    "on-tertiary-fixed": "#131f00",
+                    "inverse-on-surface": "#f4f0ee",
+                    "tertiary-container": "#f3ffd5",
+                    "surface-bright": "#fdf8f7",
+                    "primary": "#615e59",
+                    "on-primary-fixed-variant": "#494642",
+                    "on-tertiary-fixed-variant": "#364e00",
+                    "primary-fixed": "#e7e2db",
+                    "surface-dim": "#ddd9d8",
+                    "outline": "#7b776e",
+                    "on-tertiary": "#ffffff",
+                    "on-secondary-fixed": "#3d0600",
+                    "on-background": "#1c1b1b",
+                    "on-secondary": "#ffffff",
+                    "surface-variant": "#e6e2e0",
+                    "inverse-primary": "#cbc6bf",
+                    "surface-container-highest": "#e6e2e0",
+                    "surface": "#fdf8f7",
+                    "on-surface": "#1c1b1b",
+                    "on-error-container": "#93000a",
+                    "on-primary": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "2xl": "1.5rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "xs": "4px",
+                    "unit": "4px",
+                    "safe-area": "20px",
+                    "xl": "32px",
+                    "lg": "24px",
+                    "sm": "8px",
+                    "md": "16px",
+                    "gutter": "16px"
+            },
+            "fontFamily": {
+                    "headline-sm": ["Plus Jakarta Sans"],
+                    "button-text": ["Plus Jakarta Sans"],
+                    "label-md": ["Plus Jakarta Sans"],
+                    "label-lg": ["Plus Jakarta Sans"],
+                    "body-md": ["Plus Jakarta Sans"],
+                    "body-lg": ["Plus Jakarta Sans"],
+                    "display-lg": ["Plus Jakarta Sans"],
+                    "headline-md": ["Plus Jakarta Sans"]
+            },
+            "fontSize": {
+                    "headline-sm": ["20px", {"lineHeight": "28px", "fontWeight": "700"}],
+                    "button-text": ["18px", {"lineHeight": "24px", "fontWeight": "800"}],
+                    "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "700"}],
+                    "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "500"}],
+                    "body-lg": ["18px", {"lineHeight": "26px", "fontWeight": "500"}],
+                    "display-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "700"}]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        /* Custom squishy button animation */
+        .btn-squish {
+            transition: transform 0.1s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.1s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .btn-squish:active {
+            transform: translateY(4px);
+            box-shadow: 0 0px 0 transparent !important;
+        }
+        /* Hide scrollbar for clean UI */
+        ::-webkit-scrollbar { display: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background h-screen w-screen overflow-hidden flex flex-col font-body-md select-none">
+<!-- Top HUD Layer (Fixed, pass-through pointer events) -->
+<div class="fixed top-0 left-0 w-full z-40 pointer-events-none">
+<!-- Subtle gradient for text readability -->
+<div class="absolute top-0 left-0 w-full h-32 bg-gradient-to-b from-background/60 to-transparent"></div>
+<div class="relative px-safe py-safe flex justify-between items-center">
+<!-- Left: Back Button -->
+<button aria-label="Back" class="w-12 h-12 bg-surface-container-low/90 backdrop-blur-sm rounded-full flex items-center justify-center shadow-sm shadow-secondary/10 text-on-surface-variant pointer-events-auto btn-squish hover:bg-surface-variant transition-colors">
+<span class="material-symbols-outlined" style="font-size: 24px;">arrow_back</span>
+</button>
+<!-- Center: Level Indicator -->
+<div class="bg-surface-container-low/90 backdrop-blur-sm px-5 py-2.5 rounded-full shadow-sm shadow-secondary/10 pointer-events-auto border border-surface-container-lowest/50">
+<span class="font-label-lg text-label-lg text-on-surface-variant">Coffee Shop - Lvl 12</span>
+</div>
+<!-- Right: Resources & Pause -->
+<div class="flex items-center gap-sm pointer-events-auto">
+<!-- Coin Pill -->
+<div class="bg-surface-container-low/90 backdrop-blur-sm h-12 px-4 rounded-full flex items-center gap-2 shadow-sm shadow-secondary/10 border border-surface-container-lowest/50">
+<span class="material-symbols-outlined text-[#D4AF37]" style="font-variation-settings: 'FILL' 1;">monetization_on</span>
+<span class="font-label-lg text-label-lg text-primary">1,240</span>
+</div>
+<!-- Pause Button -->
+<button aria-label="Pause" class="w-12 h-12 bg-surface-container-low/90 backdrop-blur-sm rounded-full flex items-center justify-center shadow-sm shadow-secondary/10 text-on-surface-variant btn-squish hover:bg-surface-variant transition-colors">
+<span class="material-symbols-outlined" style="font-size: 24px;">pause</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Main Gameplay Canvas (Illustration) -->
+<div class="flex-1 relative w-full h-full bg-surface-variant">
+<div class="absolute inset-0 bg-cover bg-center bg-no-repeat w-full h-full" data-alt="A highly detailed, cozy illustration of a warmly lit independent coffee shop interior. The style is modern minimalist yet tactile, resembling high-end storybook art or a premium isometric game asset. Soft, diffused ambient lighting creates a relaxed, meditative mood. The palette uses rich terracottas, warm creams, and deep browns. Sunlight streams through a large window, illuminating scattered items on polished wooden tables. The objects to find are subtly integrated into the serene scene without looking cluttered." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC7K9zNlz8q98-z91Mjg7CWUb-y2w7FTr8C5GJWnabspZ1qg97uoFoa84uQbt8y0Q5x6AIa9pEqF1zSUtUW5O67ifDD2G3DxL4qtzaWb8N6tVbxwRqiHKNAe29JJPRXgGgUR1UPP0ImM9oXhu2eEFm-1--giyf5W6nrQBfPBxBtsmofw_jFWS3sNZYKz36ZKEX-pY_QidR0nOGGNBUuPqaCQoKThwFEROH3Zm7TZH1fIlz06rbnvBfB2fiaxFTReG9WVX5UCKo6gno')"></div>
+</div>
+<!-- Bottom Object Tray -->
+<div class="relative bg-surface-container-low rounded-t-2xl shadow-[0_-8px_24px_rgba(139,94,60,0.12)] border-t border-surface-container-lowest w-full z-50 pt-lg pb-safe px-gutter mt-auto flex flex-col">
+<!-- FAB: Hint Button (Positioned straddling the tray border) -->
+<button class="absolute -top-7 right-safe w-14 h-14 bg-secondary text-on-secondary rounded-full flex items-center justify-center shadow-[0_4px_0_theme(colors.on-secondary-container)] btn-squish z-50 group">
+<span class="material-symbols-outlined" style="font-size: 28px;">search</span>
+<!-- Badge -->
+<div class="absolute -top-1 -right-1 w-6 h-6 bg-surface-container-lowest text-secondary rounded-full flex items-center justify-center font-label-md text-label-md shadow-sm border-2 border-surface-container-lowest group-active:translate-y-1 transition-transform">3</div>
+</button>
+<!-- Tray Header -->
+<div class="flex justify-between items-end mb-md px-1">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Find these objects</h2>
+<span class="font-label-lg text-label-lg text-on-surface-variant bg-surface-variant px-3 py-1 rounded-full">0/6</span>
+</div>
+<!-- Objects Grid -->
+<div class="grid grid-cols-3 gap-sm md:grid-cols-6 max-w-3xl mx-auto w-full">
+<!-- Object 1: Coffee Cup -->
+<button class="bg-surface-container border border-outline-variant/40 rounded-xl aspect-square flex flex-col items-center justify-center p-2 shadow-[inset_0_2px_4px_rgba(255,255,255,0.6),inset_0_-2px_4px_rgba(139,94,60,0.05)] hover:bg-surface-container-high transition-colors active:scale-95 group">
+<div class="w-10 h-10 bg-surface-container-lowest rounded-full flex items-center justify-center mb-1 shadow-sm text-secondary">
+<span class="material-symbols-outlined">local_cafe</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant truncate w-full text-center">Coffee Cup</span>
+</button>
+<!-- Object 2: Croissant -->
+<button class="bg-surface-container border border-outline-variant/40 rounded-xl aspect-square flex flex-col items-center justify-center p-2 shadow-[inset_0_2px_4px_rgba(255,255,255,0.6),inset_0_-2px_4px_rgba(139,94,60,0.05)] hover:bg-surface-container-high transition-colors active:scale-95 group">
+<div class="w-10 h-10 bg-surface-container-lowest rounded-full flex items-center justify-center mb-1 shadow-sm text-secondary">
+<span class="material-symbols-outlined">bakery_dining</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant truncate w-full text-center">Croissant</span>
+</button>
+<!-- Object 3: Keys -->
+<button class="bg-surface-container border border-outline-variant/40 rounded-xl aspect-square flex flex-col items-center justify-center p-2 shadow-[inset_0_2px_4px_rgba(255,255,255,0.6),inset_0_-2px_4px_rgba(139,94,60,0.05)] hover:bg-surface-container-high transition-colors active:scale-95 group">
+<div class="w-10 h-10 bg-surface-container-lowest rounded-full flex items-center justify-center mb-1 shadow-sm text-secondary">
+<span class="material-symbols-outlined">key</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant truncate w-full text-center">Keys</span>
+</button>
+<!-- Object 4: Camera -->
+<button class="bg-surface-container border border-outline-variant/40 rounded-xl aspect-square flex flex-col items-center justify-center p-2 shadow-[inset_0_2px_4px_rgba(255,255,255,0.6),inset_0_-2px_4px_rgba(139,94,60,0.05)] hover:bg-surface-container-high transition-colors active:scale-95 group">
+<div class="w-10 h-10 bg-surface-container-lowest rounded-full flex items-center justify-center mb-1 shadow-sm text-secondary">
+<span class="material-symbols-outlined">photo_camera</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant truncate w-full text-center">Camera</span>
+</button>
+<!-- Object 5: Notebook -->
+<button class="bg-surface-container border border-outline-variant/40 rounded-xl aspect-square flex flex-col items-center justify-center p-2 shadow-[inset_0_2px_4px_rgba(255,255,255,0.6),inset_0_-2px_4px_rgba(139,94,60,0.05)] hover:bg-surface-container-high transition-colors active:scale-95 group">
+<div class="w-10 h-10 bg-surface-container-lowest rounded-full flex items-center justify-center mb-1 shadow-sm text-secondary">
+<span class="material-symbols-outlined">menu_book</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant truncate w-full text-center">Notebook</span>
+</button>
+<!-- Object 6: Headphones -->
+<button class="bg-surface-container border border-outline-variant/40 rounded-xl aspect-square flex flex-col items-center justify-center p-2 shadow-[inset_0_2px_4px_rgba(255,255,255,0.6),inset_0_-2px_4px_rgba(139,94,60,0.05)] hover:bg-surface-container-high transition-colors active:scale-95 group">
+<div class="w-10 h-10 bg-surface-container-lowest rounded-full flex items-center justify-center mb-1 shadow-sm text-secondary">
+<span class="material-symbols-outlined">headphones</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant truncate w-full text-center">Headphones</span>
+</button>
+</div>
+</div>
+</body></html>

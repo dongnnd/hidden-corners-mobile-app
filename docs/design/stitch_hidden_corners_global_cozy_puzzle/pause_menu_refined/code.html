@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+
+<html class="h-full" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>Hidden Corners - Game Paused</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "background": "#fdf8f7",
+                        "tertiary": "#496800",
+                        "surface-tint": "#615e59",
+                        "on-primary-fixed": "#1d1b17",
+                        "on-tertiary-container": "#5b7d11",
+                        "on-surface-variant": "#4a463f",
+                        "inverse-surface": "#31302f",
+                        "surface-container-high": "#ebe7e6",
+                        "error-container": "#ffdad6",
+                        "surface-container": "#f1edec",
+                        "on-secondary-container": "#752817",
+                        "primary-fixed-dim": "#cbc6bf",
+                        "secondary": "#9b4430",
+                        "on-error": "#ffffff",
+                        "secondary-fixed": "#ffdad2",
+                        "secondary-container": "#fd9077",
+                        "on-primary-container": "#76726d",
+                        "primary-container": "#fff9f2",
+                        "on-secondary-fixed-variant": "#7c2d1b",
+                        "tertiary-fixed": "#c8f17a",
+                        "secondary-fixed-dim": "#ffb4a3",
+                        "error": "#ba1a1a",
+                        "tertiary-fixed-dim": "#add461",
+                        "surface-container-lowest": "#ffffff",
+                        "outline-variant": "#ccc6bc",
+                        "surface-container-low": "#f7f3f1",
+                        "on-tertiary-fixed": "#131f00",
+                        "inverse-on-surface": "#f4f0ee",
+                        "tertiary-container": "#f3ffd5",
+                        "surface-bright": "#fdf8f7",
+                        "primary": "#615e59",
+                        "on-primary-fixed-variant": "#494642",
+                        "on-tertiary-fixed-variant": "#364e00",
+                        "primary-fixed": "#e7e2db",
+                        "surface-dim": "#ddd9d8",
+                        "outline": "#7b776e",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-fixed": "#3d0600",
+                        "on-background": "#1c1b1b",
+                        "on-secondary": "#ffffff",
+                        "surface-variant": "#e6e2e0",
+                        "inverse-primary": "#cbc6bf",
+                        "surface-container-highest": "#e6e2e0",
+                        "surface": "#fdf8f7",
+                        "on-surface": "#1c1b1b",
+                        "on-error-container": "#93000a",
+                        "on-primary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xs": "4px",
+                        "unit": "4px",
+                        "safe-area": "20px",
+                        "xl": "32px",
+                        "lg": "24px",
+                        "sm": "8px",
+                        "md": "16px",
+                        "gutter": "16px"
+                    },
+                    "fontFamily": {
+                        "headline-sm": ["Plus Jakarta Sans"],
+                        "button-text": ["Plus Jakarta Sans"],
+                        "label-md": ["Plus Jakarta Sans"],
+                        "label-lg": ["Plus Jakarta Sans"],
+                        "body-md": ["Plus Jakarta Sans"],
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "display-lg": ["Plus Jakarta Sans"],
+                        "headline-md": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "700" }],
+                        "button-text": ["18px", { "lineHeight": "24px", "fontWeight": "800" }],
+                        "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "700" }],
+                        "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "500" }],
+                        "body-lg": ["18px", { "lineHeight": "26px", "fontWeight": "500" }],
+                        "display-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "800" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .squishy-btn:active {
+            transform: translateY(2px);
+            box-shadow: none !important;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background h-full text-on-background font-body-md antialiased overflow-hidden selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- Dimmed Gameplay Background (Simulated) -->
+<div class="fixed inset-0 z-0">
+<div class="bg-cover bg-center w-full h-full filter blur-sm scale-105" data-alt="A cozy, stylized living room scene with soft afternoon lighting, warm beige and terracotta tones, plants, and books. The scene is slightly blurred to simulate a background out of focus during a pause screen. Cozy premium aesthetic." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCm-AOp9a_-fPGk6fXJhVSbUR2Moy5NRroAf2RvJQoo_vl3RtG2ktWDGD4WPXN1QoJ6W-vzAOC6mR98nVT1iNrSSWfvcuz-pgGomnbYy-buHrvu1LZBehXk1fmhnm2T-eWo9_XT6gU-ugGOT0VvHH5yWkVmT3Sq6WVgwMu3DgZnhj98aRCVIbmgIMh5AxVqXBfa4w6YYT-xCyUuHQogwFL1a_FXcJZUP5AJOVPJhhBn3RAYDgOUmzWaTtofvt93_voseH6xex8KFxU')"></div>
+<!-- Overlay -->
+<div class="absolute inset-0 bg-on-background/40 backdrop-blur-sm"></div>
+</div>
+<!-- Pause Modal Container -->
+<div class="fixed inset-0 z-50 flex items-center justify-center p-gutter">
+<!-- Modal Content -->
+<div class="bg-surface-container-low rounded-[24px] w-full max-w-sm shadow-xl flex flex-col overflow-hidden border-t border-surface-container-lowest/50">
+<!-- Header -->
+<div class="pt-lg pb-md px-lg text-center relative">
+<h2 class="font-display-lg text-display-lg text-secondary">Game Paused</h2>
+</div>
+<!-- Content Area -->
+<div class="px-lg pb-lg flex flex-col gap-md">
+<!-- Main Action: Resume -->
+<button class="squishy-btn w-full bg-secondary text-on-secondary py-md rounded-full font-button-text text-button-text shadow-[0_4px_0_rgba(117,40,23,1)] transition-transform flex items-center justify-center gap-sm">
+<span class="material-symbols-outlined">play_arrow</span>
+                    Resume
+                </button>
+<!-- Secondary Action: Restart -->
+<button class="squishy-btn w-full bg-surface-container-highest text-on-surface-variant py-md rounded-full font-button-text text-button-text shadow-[0_2px_0_rgba(139,94,60,0.2)] transition-transform flex items-center justify-center gap-sm">
+<span class="material-symbols-outlined">refresh</span>
+                    Restart Level
+                </button>
+<!-- Toggles Container -->
+<div class="bg-surface-container rounded-xl p-md flex flex-col gap-md mt-sm shadow-inner">
+<!-- Sound Toggle -->
+<div class="flex justify-between items-center">
+<div class="flex items-center gap-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-primary">volume_up</span>
+<span class="font-label-lg text-label-lg">Sound Effects</span>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox" value=""/>
+<div class="w-11 h-6 bg-surface-variant peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-secondary"></div>
+</label>
+</div>
+<!-- Divider -->
+<div class="h-px w-full bg-outline-variant/30"></div>
+<!-- Music Toggle -->
+<div class="flex justify-between items-center">
+<div class="flex items-center gap-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-primary">music_note</span>
+<span class="font-label-lg text-label-lg">Music</span>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox" value=""/>
+<div class="w-11 h-6 bg-surface-variant peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-secondary"></div>
+</label>
+</div>
+</div>
+<!-- Lower Actions -->
+<div class="flex gap-sm mt-sm">
+<button class="flex-1 py-sm rounded-lg border-2 border-outline-variant text-on-surface-variant font-label-lg text-label-lg hover:bg-surface-variant/50 transition-colors flex flex-col items-center justify-center gap-xs">
+<span class="material-symbols-outlined">settings</span>
+                        Settings
+                    </button>
+<button class="flex-1 py-sm rounded-lg border-2 border-outline-variant text-on-surface-variant font-label-lg text-label-lg hover:bg-surface-variant/50 transition-colors flex flex-col items-center justify-center gap-xs">
+<span class="material-symbols-outlined">logout</span>
+                        Exit Chapter
+                    </button>
+</div>
+</div>
+</div>
+</div>
+</body></html>

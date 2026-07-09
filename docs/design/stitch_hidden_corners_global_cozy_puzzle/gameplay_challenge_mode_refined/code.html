@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/>
+<title>Hidden Corners - Challenge Mode</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "background": "#fdf8f7",
+                        "tertiary": "#496800",
+                        "surface-tint": "#615e59",
+                        "on-primary-fixed": "#1d1b17",
+                        "on-tertiary-container": "#5b7d11",
+                        "on-surface-variant": "#4a463f",
+                        "inverse-surface": "#31302f",
+                        "surface-container-high": "#ebe7e6",
+                        "error-container": "#ffdad6",
+                        "surface-container": "#f1edec",
+                        "on-secondary-container": "#752817",
+                        "primary-fixed-dim": "#cbc6bf",
+                        "secondary": "#9b4430",
+                        "on-error": "#ffffff",
+                        "secondary-fixed": "#ffdad2",
+                        "secondary-container": "#fd9077",
+                        "on-primary-container": "#76726d",
+                        "primary-container": "#fff9f2",
+                        "on-secondary-fixed-variant": "#7c2d1b",
+                        "tertiary-fixed": "#c8f17a",
+                        "secondary-fixed-dim": "#ffb4a3",
+                        "error": "#ba1a1a",
+                        "tertiary-fixed-dim": "#add461",
+                        "surface-container-lowest": "#ffffff",
+                        "outline-variant": "#ccc6bc",
+                        "surface-container-low": "#f7f3f1",
+                        "on-tertiary-fixed": "#131f00",
+                        "inverse-on-surface": "#f4f0ee",
+                        "tertiary-container": "#f3ffd5",
+                        "surface-bright": "#fdf8f7",
+                        "primary": "#615e59",
+                        "on-primary-fixed-variant": "#494642",
+                        "on-tertiary-fixed-variant": "#364e00",
+                        "primary-fixed": "#e7e2db",
+                        "surface-dim": "#ddd9d8",
+                        "outline": "#7b776e",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-fixed": "#3d0600",
+                        "on-background": "#1c1b1b",
+                        "on-secondary": "#ffffff",
+                        "surface-variant": "#e6e2e0",
+                        "inverse-primary": "#cbc6bf",
+                        "surface-container-highest": "#e6e2e0",
+                        "surface": "#fdf8f7",
+                        "on-surface": "#1c1b1b",
+                        "on-error-container": "#93000a",
+                        "on-primary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xs": "4px",
+                        "unit": "4px",
+                        "safe-area": "20px",
+                        "xl": "32px",
+                        "lg": "24px",
+                        "sm": "8px",
+                        "md": "16px",
+                        "gutter": "16px"
+                    },
+                    "fontFamily": {
+                        "headline-sm": ["Plus Jakarta Sans"],
+                        "button-text": ["Plus Jakarta Sans"],
+                        "label-md": ["Plus Jakarta Sans"],
+                        "label-lg": ["Plus Jakarta Sans"],
+                        "body-md": ["Plus Jakarta Sans"],
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "display-lg": ["Plus Jakarta Sans"],
+                        "headline-md": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "700" }],
+                        "button-text": ["18px", { "lineHeight": "24px", "fontWeight": "800" }],
+                        "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "700" }],
+                        "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "500" }],
+                        "body-lg": ["18px", { "lineHeight": "26px", "fontWeight": "500" }],
+                        "display-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "800" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { background-color: #fdf8f7; -webkit-tap-highlight-color: transparent; }
+        .cozy-shadow { box-shadow: 0 4px 12px rgba(139, 94, 60, 0.08); }
+        .inner-highlight { box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.6); }
+        .button-depth { box-shadow: 0 4px 0 #752817; transition: all 0.1s; }
+        .button-depth:active { transform: translateY(4px); box-shadow: 0 0 0 #752817; }
+        .timer-pulse { animation: pulse 2s infinite; }
+        @keyframes pulse {
+            0% { transform: scale(1); opacity: 1; }
+            50% { transform: scale(1.05); opacity: 0.9; }
+            100% { transform: scale(1); opacity: 1; }
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="w-screen h-screen overflow-hidden flex flex-col relative font-body-md text-on-surface">
+<!-- Main Game Canvas (Background) -->
+<div class="absolute inset-0 z-0">
+<div class="w-full h-full bg-cover bg-center" data-alt="A cozy, beautifully illustrated isometric room interior filled with hidden objects. The scene is warmly lit with soft natural light coming through a window. The style is modern, illustrative, and inviting, with a color palette of soft creams, warm browns, and earthy greens. The setting feels like a relaxing premium puzzle game environment." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBuoY5j4qScNnR0E_0LE6-QS94hKVGOCZcU7QwODnSTdJac8qIFqE8g5O2tv0E55dJxC7aMD4ASlLwriG3uyWfT5Vp_9RpJYG9eFPDTJQD6DiKDpXarIWN6qdjIB1l7pPZbk2gwqoShfzIlVidDZkxGk27mfDGW-3SssXE8HzvSXI7wp9Ko8PBUPGnHrK1TwxKuPhd9t4Z9wnfOho5pzup34B-smrx9zAhPCNM7bohfhgGau7kDtvrCE_ej1yrfgQHIcUXoBEw4xzQ')"></div>
+<!-- Overlay for slightly better HUD readability -->
+<div class="absolute inset-0 bg-gradient-to-b from-black/20 via-transparent to-black/30 pointer-events-none"></div>
+</div>
+<!-- HUD Layer -->
+<div class="absolute top-0 left-0 w-full p-safe-area z-10 flex justify-between items-start pointer-events-none">
+<!-- Left Side: Pause & Combo -->
+<div class="flex flex-col gap-sm pointer-events-auto items-start">
+<button aria-label="Pause" class="w-12 h-12 bg-surface-container-low rounded-full flex items-center justify-center cozy-shadow inner-highlight active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-on-surface" style="font-variation-settings: 'FILL' 1;">pause</span>
+</button>
+<div class="mt-2 bg-secondary text-on-secondary px-3 py-1 rounded-full font-headline-sm flex items-center gap-1 shadow-lg transform -rotate-3 border-2 border-surface-container-lowest">
+<span class="material-symbols-outlined text-sm">local_fire_department</span>
+<span>x3</span>
+</div>
+</div>
+<!-- Center: Timer (Challenge Mode specific) -->
+<div class="flex flex-col items-center pointer-events-auto">
+<div class="bg-surface-container-lowest/90 backdrop-blur-sm px-6 py-2 rounded-full border-2 border-secondary cozy-shadow flex items-center gap-2 timer-pulse">
+<span class="material-symbols-outlined text-secondary">timer</span>
+<span class="font-display-lg text-display-lg text-secondary">2:45</span>
+</div>
+<span class="font-label-md text-label-md text-surface-container-lowest mt-1 drop-shadow-md">Time Remaining</span>
+</div>
+<!-- Right Side: Score & Resources -->
+<div class="flex flex-col gap-sm items-end pointer-events-auto">
+<!-- Score -->
+<div class="bg-surface-container-low/90 backdrop-blur-sm rounded-full pl-2 pr-4 py-1.5 flex items-center gap-2 cozy-shadow inner-highlight">
+<div class="w-8 h-8 rounded-full bg-secondary flex items-center justify-center">
+<span class="material-symbols-outlined text-on-secondary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="font-headline-sm text-headline-sm text-on-surface">4,500</span>
+</div>
+<!-- Coins -->
+<div class="bg-surface-container-low/90 backdrop-blur-sm rounded-full pl-2 pr-4 py-1.5 flex items-center gap-2 cozy-shadow inner-highlight">
+<div class="w-8 h-8 rounded-full bg-tertiary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-on-tertiary-fixed text-sm" style="font-variation-settings: 'FILL' 1;">toll</span>
+</div>
+<span class="font-headline-sm text-headline-sm text-on-surface">1,240</span>
+</div>
+</div>
+</div>
+<!-- Floating Hint Button -->
+<div class="absolute bottom-32 right-safe-area z-20 pointer-events-auto">
+<button class="w-14 h-14 bg-secondary rounded-full flex items-center justify-center button-depth text-on-secondary relative">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">lightbulb</span>
+<div class="absolute -top-2 -right-2 bg-surface-container-lowest text-secondary w-6 h-6 rounded-full flex items-center justify-center font-label-md text-label-md border-2 border-secondary">
+                2
+            </div>
+</button>
+</div>
+<!-- Bottom Tray: Objectives -->
+<div class="absolute bottom-0 left-0 w-full bg-surface-container-low rounded-t-3xl cozy-shadow inner-highlight pb-safe pt-md px-gutter z-10">
+<div class="w-12 h-1 bg-outline-variant rounded-full mx-auto mb-4"></div>
+<div class="flex justify-between items-end mb-3">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Find these objects</h2>
+<span class="font-label-lg text-label-lg text-secondary font-bold">3/6</span>
+</div>
+<div class="flex overflow-x-auto gap-3 pb-2 snap-x hide-scrollbar">
+<!-- Checked Item 1 -->
+<div class="min-w-[80px] h-[80px] bg-surface-variant/50 rounded-xl flex items-center justify-center opacity-50 relative snap-start">
+<div class="absolute inset-0 flex items-center justify-center">
+<span class="material-symbols-outlined text-secondary text-3xl" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<img class="w-12 h-12 object-contain mix-blend-multiply opacity-30" data-alt="A small illustrated icon of a ceramic coffee cup in a warm, cozy style on a transparent background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-F9NYa77E-SocS79R6tB53gEz9FPatleKZ0STNNiWOCz_qy8lkTTXCuxrfcIxpJt1MIzrCK6ApKIH297iim04Janw5yzeCMBq2XkXSXXvy0w5F6UBGjWLv2JkNQszfzxzC_lTOZzXyX2y5M2z4jVqPonHegE25nEahMOHLHQ3nRi1WhvDA0uB4E-OoNmBE-qWaPR9cYH3kxKUSy2VeREkiExxYlHqCpCcqKmgAMYrkG6r7tlwCDhpuah2JV5qy_9tO1qXoUoNCOw"/>
+</div>
+<!-- Checked Item 2 -->
+<div class="min-w-[80px] h-[80px] bg-surface-variant/50 rounded-xl flex items-center justify-center opacity-50 relative snap-start">
+<div class="absolute inset-0 flex items-center justify-center">
+<span class="material-symbols-outlined text-secondary text-3xl" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<img class="w-12 h-12 object-contain mix-blend-multiply opacity-30" data-alt="A small illustrated icon of a flaky croissant in a warm, cozy style on a transparent background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDpDFBcvuYyhkOswYJjLqGN45jqrqbhQn4Y8OYw0dvQ03qn2cTbhvj-vyOiqZd04Yegi4yZNy_eMVBSe4Rwjw9_eI1o4cO7Wwl1v8e239SAE4Cw9AUgRUvR7eu1QLajraHAdI2-o-o8jtwG_F8D0rv67gA-CQeZIKEZZdRQc0bXQDtLkEjjV6xlC50n4fmj-5eQLR8YUXeG1n3BOwfw8estwqOESMAxtzGJtaxk_1jxmy6i3eiTTJ_TB9qjGnhXoDDZVNrgk7zSEiI"/>
+</div>
+<!-- Checked Item 3 -->
+<div class="min-w-[80px] h-[80px] bg-surface-variant/50 rounded-xl flex items-center justify-center opacity-50 relative snap-start">
+<div class="absolute inset-0 flex items-center justify-center">
+<span class="material-symbols-outlined text-secondary text-3xl" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<img class="w-12 h-12 object-contain mix-blend-multiply opacity-30" data-alt="A small illustrated icon of a set of keys on a ring in a warm, cozy style on a transparent background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDeIzk2V3TwPqdpQV7eJCyCwKSAvdQQsp2u72V61_ZK3xvefJGm9-D0C85zlrSGtafg-0cO881mavg_Pc3LuO7ke3uWseKcQPHBJp5UHCvjuO7QsDmy2500Z4HENPRZQhRYqREOJqjReMdFpJ-uPNX4ct98e03Tw-Xh9Ws6RzGtPyjCg1G0UarkkFLRvfV3fznVpu2l_7t752PAqaoxhFGCNKjR1jl8ii3glu2-zXa6E3nxOfJ-Hhw-elCfY_UdcFk1OKnfjt0jafA"/>
+</div>
+<!-- Active Item 1 -->
+<div class="min-w-[80px] h-[80px] bg-surface-container-lowest rounded-xl flex items-center justify-center shadow-sm border border-outline-variant snap-start">
+<img class="w-12 h-12 object-contain mix-blend-multiply" data-alt="A small illustrated icon of a vintage camera in a warm, cozy style on a transparent background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBodcCNLR-Ss_Wv5jQRL9KTug51b2HoK9QoQasuZH5WPvsOzXBT2bc0NajlCFMcuJvqYVWH4QkA3oZPCX8wiw2fWDpC-nsw2XTeWLtwTaHudN-_weMkKaaPiZh1Zj__LnaV0vXGFn246NYK69N05Dgt2Dg1ImXi7dlpeKY2fQsHKsubQ3UDp3w64D2Ua44oAfk6GicGi0UxZTNFlopcorZfl_6mjkgSWIA52no8ehB32mdDYU4SJlEJC5M2W15iG9J6Al5evQeEvfc"/>
+</div>
+<!-- Active Item 2 -->
+<div class="min-w-[80px] h-[80px] bg-surface-container-lowest rounded-xl flex items-center justify-center shadow-sm border border-outline-variant snap-start">
+<img class="w-12 h-12 object-contain mix-blend-multiply" data-alt="A small illustrated icon of a leather-bound notebook in a warm, cozy style on a transparent background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCxB-VAnEW0jgaCGyomBXNQBB2KByQwz7Hrjmse4CrYwGHI0oNPB5IR_vbJpctA0NgJRsP1EI2QZlDCsuJzMGAPzxkznuV9e34VFakoyp83hnRUo0X7f2wO4oJHeHO0-wV9VsQxxUzF0etTrOD4Y4zG5Dinu_aJilAYpRSi0S-0UmgIvjBM-y_VJqVOpHqwuZmfBGyBkrlL9miT6nRJehAqCR1XErxVnIV4xyukz6ky2Z66eAF2Ln8L9EJINT93USkQMD8lXsQNMk8"/>
+</div>
+<!-- Active Item 3 -->
+<div class="min-w-[80px] h-[80px] bg-surface-container-lowest rounded-xl flex items-center justify-center shadow-sm border border-outline-variant snap-start">
+<img class="w-12 h-12 object-contain mix-blend-multiply" data-alt="A small illustrated icon of over-ear headphones in a warm, cozy style on a transparent background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCH-fqfx8JGXHK2aCnjKWI2iOSjPQ_LAUEEmofx0sZudwm9hoyRR3re4mneDkY-oEPdbFCcmoe-hb0NEgr0-ApOBh5oyH0AEHyONJeUKnraySsbwqzLm6eoE27bzavPo_Oz2paXaTOjbdkxYJBawonh077-FHGytiZvloQmwZld4gJEpMJ9cgLn71vxW2gfhH05r8dx-kBSsygo4KTPDveCBs1bCgNzI3jndPU1keY7ze30X5MINE3keB6GKHqLZWjtBnj8MqD31Bo"/>
+</div>
+</div>
+</div>
+<style>
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</body></html>

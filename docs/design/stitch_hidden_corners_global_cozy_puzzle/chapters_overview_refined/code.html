@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/>
+<title>Chapters</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "background": "#fdf8f7",
+                        "tertiary": "#496800",
+                        "surface-tint": "#615e59",
+                        "on-primary-fixed": "#1d1b17",
+                        "on-tertiary-container": "#5b7d11",
+                        "on-surface-variant": "#4a463f",
+                        "inverse-surface": "#31302f",
+                        "surface-container-high": "#ebe7e6",
+                        "error-container": "#ffdad6",
+                        "surface-container": "#f1edec",
+                        "on-secondary-container": "#752817",
+                        "primary-fixed-dim": "#cbc6bf",
+                        "secondary": "#9b4430",
+                        "on-error": "#ffffff",
+                        "secondary-fixed": "#ffdad2",
+                        "secondary-container": "#fd9077",
+                        "on-primary-container": "#76726d",
+                        "primary-container": "#fff9f2",
+                        "on-secondary-fixed-variant": "#7c2d1b",
+                        "tertiary-fixed": "#c8f17a",
+                        "secondary-fixed-dim": "#ffb4a3",
+                        "error": "#ba1a1a",
+                        "tertiary-fixed-dim": "#add461",
+                        "surface-container-lowest": "#ffffff",
+                        "outline-variant": "#ccc6bc",
+                        "surface-container-low": "#f7f3f1",
+                        "on-tertiary-fixed": "#131f00",
+                        "inverse-on-surface": "#f4f0ee",
+                        "tertiary-container": "#f3ffd5",
+                        "surface-bright": "#fdf8f7",
+                        "primary": "#615e59",
+                        "on-primary-fixed-variant": "#494642",
+                        "on-tertiary-fixed-variant": "#364e00",
+                        "primary-fixed": "#e7e2db",
+                        "surface-dim": "#ddd9d8",
+                        "outline": "#7b776e",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-fixed": "#3d0600",
+                        "on-background": "#1c1b1b",
+                        "on-secondary": "#ffffff",
+                        "surface-variant": "#e6e2e0",
+                        "inverse-primary": "#cbc6bf",
+                        "surface-container-highest": "#e6e2e0",
+                        "surface": "#fdf8f7",
+                        "on-surface": "#1c1b1b",
+                        "on-error-container": "#93000a",
+                        "on-primary": "#ffffff",
+                        "warm-brown": "#8B5E3C",
+                        "soft-beige": "#F5EFEB",
+                        "gold": "#D4AF37"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px",
+                        "chapter": "24px"
+                    },
+                    "spacing": {
+                        "xs": "4px",
+                        "unit": "4px",
+                        "safe-area": "20px",
+                        "xl": "32px",
+                        "lg": "24px",
+                        "sm": "8px",
+                        "md": "16px",
+                        "gutter": "16px"
+                    },
+                    "fontFamily": {
+                        "headline-sm": ["Plus Jakarta Sans"],
+                        "button-text": ["Plus Jakarta Sans"],
+                        "label-md": ["Plus Jakarta Sans"],
+                        "label-lg": ["Plus Jakarta Sans"],
+                        "body-md": ["Plus Jakarta Sans"],
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "display-lg": ["Plus Jakarta Sans"],
+                        "headline-md": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "700" }],
+                        "button-text": ["18px", { "lineHeight": "24px", "fontWeight": "800" }],
+                        "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "700" }],
+                        "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "500" }],
+                        "body-lg": ["18px", { "lineHeight": "26px", "fontWeight": "500" }],
+                        "display-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "800" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined[style*="font-variation-settings: 'FILL' 1;"] {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        
+        .chapter-shadow {
+            box-shadow: 0 4px 20px rgba(139, 94, 60, 0.12);
+        }
+        
+        .progress-bar-bg {
+            background-color: #E6DFD8;
+        }
+        
+        .progress-bar-fill {
+            background: linear-gradient(90deg, #add461 0%, #496800 100%);
+        }
+        
+        .gold-gradient {
+            background: linear-gradient(135deg, #D4AF37 0%, #F3E5AB 50%, #D4AF37 100%);
+        }
+        
+        .locked-overlay {
+            background: rgba(245, 239, 235, 0.4);
+            backdrop-filter: blur(2px);
+        }
+
+        body {
+            /* Fallback safe area variable if not supported */
+            --safe-area-top: env(safe-area-inset-top, 20px);
+            --safe-area-bottom: env(safe-area-inset-bottom, 20px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen pb-[100px] flex justify-center">
+<div class="w-full max-w-md mx-auto relative flex flex-col h-full">
+<!-- TopAppBar -->
+<header class="w-full top-0 sticky z-40 bg-background dark:bg-surface-dim shadow-sm shadow-secondary/10 px-safe py-md flex justify-between items-center transition-all duration-300" id="topAppBar">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full overflow-hidden bg-surface-variant flex-shrink-0 border border-outline-variant">
+<img alt="User profile photo" class="w-full h-full object-cover" data-alt="A cozy, stylized portrait avatar of a player character in a warm, premium aesthetic. Soft lighting, neutral cream background, subtle illustrative style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC0PZ_eT_Aykn9NLfM7L2Y25YOf3uEEKFlasMHZFmIyB7vGT3X3G9QpDx-ixh9hNFGnscmZp3RzH_n4siIaXxJ_d1tlj5AfEwnuFLYAfltow20-tvHqcvgjspCOpdTNrny4azhsqieCR57knk-0BbyJEKFdPa_me82bmI2v-_-Hxg1HewTWhRjEmkdKObIAY2uh49UUV88jL_XfFonSppDwbZqPN4IXxoIEMdoMzSRbT_VHf8T6CeaXg2w5p-fL92GAemMPKcCi24A"/>
+</div>
+<h1 class="font-headline-md text-headline-md text-secondary dark:text-secondary-fixed-dim">Hidden Corners</h1>
+</div>
+<div class="flex items-center gap-2">
+<!-- Resource Pills -->
+<div class="flex items-center bg-soft-beige/80 rounded-full px-3 py-1 border border-outline-variant/30 shadow-sm">
+<span class="material-symbols-outlined text-[#D4AF37] mr-1" style="font-variation-settings: 'FILL' 1;">monetization_on</span>
+<span class="font-label-lg text-label-lg text-on-surface-variant">1,250</span>
+</div>
+<button class="w-10 h-10 rounded-full flex items-center justify-center text-secondary dark:text-secondary-fixed-dim hover:bg-surface-variant/50 active:scale-95 transition-all">
+<span class="material-symbols-outlined">settings</span>
+</button>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-1 px-gutter py-md space-y-6 overflow-y-auto">
+<div class="flex justify-between items-end mb-2">
+<div>
+<h2 class="font-display-lg text-display-lg text-secondary">Chapters</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Continue your journey</p>
+</div>
+</div>
+<!-- Chapter 1: Unlocked, In Progress -->
+<article class="bg-surface rounded-chapter overflow-hidden chapter-shadow border-t border-soft-beige active:scale-[0.98] transition-transform cursor-pointer group">
+<!-- Hero Image Area -->
+<div class="relative h-48 w-full">
+<img alt="Grandma's Kitchen" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A warm, inviting illustrative scene of a cozy grandmother's kitchen. Sunlight streams through a window, illuminating wooden cabinets, hanging copper pots, and fresh baked goods on a rustic table. The color palette is rich in soft terracotta, warm creams, and gentle wood tones, evoking a premium, relaxing atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD7HCNvr6hY5dHSTLYl9F0u8Y8__UM6G3v7cv0tkBURZBKMmOJyAQSu2vQU2PTN5bYWArLYa4wymzKlogjP-5CfpNsICqxx0BWOfX5fD8K3p8jFW_9JOEkG41NTgNI9yL405VxW-XHfDjFcIqPeAo6ZfUM9i8faofxf1WvPC9yC-5MdL0Pj3-0Mzt9k5G_KY6EOLhzbU8DgM6fEnl8_nHNmaX3H4IuOf1ryi5leAmUNvR8UJr-adreKAc6rHF0FhqsDZ576-7Isrlw"/>
+<!-- Tags -->
+<div class="absolute top-4 left-4 flex gap-2">
+<span class="bg-secondary text-on-secondary font-label-md text-label-md px-3 py-1 rounded-full shadow-sm">New</span>
+<span class="bg-tertiary-container text-on-tertiary-container font-label-md text-label-md px-3 py-1 rounded-full shadow-sm">Relaxing</span>
+</div>
+<!-- Gradient overlay for text legibility if needed, though design calls for bottom label area -->
+<div class="absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-black/20 to-transparent"></div>
+</div>
+<!-- Content Area -->
+<div class="p-lg bg-soft-beige rounded-b-chapter relative z-10 border-t border-white/40">
+<div class="flex justify-between items-start mb-2">
+<div>
+<span class="font-label-lg text-label-lg text-secondary uppercase tracking-widest block mb-1">Chapter 1</span>
+<h3 class="font-headline-md text-headline-md text-on-background">Grandma's Kitchen</h3>
+</div>
+<div class="flex items-center gap-1 bg-surface py-1 px-2 rounded-lg border border-outline-variant/30">
+<span class="font-label-lg text-label-lg text-on-surface-variant">10 Levels</span>
+</div>
+</div>
+<!-- Progress Section -->
+<div class="mt-4">
+<div class="flex justify-between items-center mb-2">
+<span class="font-label-md text-label-md text-on-surface-variant">Progress</span>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[#D4AF37] text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-lg text-label-lg text-on-background">24/30</span>
+<span class="font-label-md text-label-md text-on-surface-variant ml-2">80%</span>
+</div>
+</div>
+<!-- Progress Bar -->
+<div class="h-2 w-full progress-bar-bg rounded-full overflow-hidden">
+<div class="h-full progress-bar-fill rounded-full" style="width: 80%;"></div>
+</div>
+</div>
+</div>
+</article>
+<!-- Chapter 2: Unlocked, Not Started -->
+<article class="bg-surface rounded-chapter overflow-hidden chapter-shadow border-t border-soft-beige active:scale-[0.98] transition-transform cursor-pointer group">
+<div class="relative h-48 w-full">
+<img alt="The Old Attic" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A serene, illustrative view of a dusty, sunlit attic filled with antique furniture, old trunks, and forgotten toys. Dust motes dance in the light from a small dormer window. Soft, cozy premium aesthetic featuring muted browns, creams, and gentle golden hour lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuATAovnpPpsk7MFAvKTux967uxRfuXhlget_2VXGreOM9-dEWvo6SINO_1qHb2ZIdspEkOKO_mpPXaVAclAK1Hoi5QQ31QTiA0JtmSGcWlF6wvIfXOEmhcoA_22-S3LCZZqjMYiWemow2iDJMqkDTMj8xBESA5xdcbQFajlRcQi4CFqARnDfT9E-atkfBjw3svWkz5xLyoqBI0u9IYIas1fMh73ifex8_Hb3XuUDV2hCqSD3slTcvX3lWkR0qWqB2j7ph9b-GvXeb8"/>
+</div>
+<div class="p-lg bg-soft-beige rounded-b-chapter relative z-10 border-t border-white/40">
+<div class="flex justify-between items-start mb-2">
+<div>
+<span class="font-label-lg text-label-lg text-secondary uppercase tracking-widest block mb-1">Chapter 2</span>
+<h3 class="font-headline-md text-headline-md text-on-background">The Old Attic</h3>
+</div>
+<div class="flex items-center gap-1 bg-surface py-1 px-2 rounded-lg border border-outline-variant/30">
+<span class="font-label-lg text-label-lg text-on-surface-variant">12 Levels</span>
+</div>
+</div>
+<div class="mt-4">
+<div class="flex justify-between items-center mb-2">
+<span class="font-label-md text-label-md text-on-surface-variant">Progress</span>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-outline-variant text-sm">star</span>
+<span class="font-label-lg text-label-lg text-on-background">0/36</span>
+<span class="font-label-md text-label-md text-on-surface-variant ml-2">0%</span>
+</div>
+</div>
+<div class="h-2 w-full progress-bar-bg rounded-full overflow-hidden">
+<div class="h-full progress-bar-fill rounded-full" style="width: 0%;"></div>
+</div>
+</div>
+</div>
+</article>
+<!-- Chapter 3: Locked -->
+<article class="bg-surface rounded-chapter overflow-hidden chapter-shadow border-t border-soft-beige relative">
+<!-- Background Image (Dimmed) -->
+<div class="absolute inset-0 z-0">
+<img alt="Paris Bakery" class="w-full h-full object-cover" data-alt="A charming, stylized illustration of a Parisian bakery storefront. Pastel awnings, intricate wrought iron details, and tempting displays of pastries visible through the glass. The scene is rendered in a soft, premium cozy aesthetic, slightly muted and desaturated to indicate a locked state." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB4j3lC61f-c8L0K2zfSWXpqGmp-dDZs1SVSS5Vk0sQqaGijw1PEK3OzuVT_XW2DNUdziv7uKvoBAQfSyEAuQ7CM4pckRe02xnWS3xre5b97Hv6TO3M5nfUb9Rq-sfEOqQh7b_oKy3D_xMZ9ba4x5WrJN7soJxxxUrUl_iDZcpkVh7pnMWO__bi9za9buOClghgHOL_I0yt42D_Zxdel1nbRp0qVnS4gHfIm3OrfPjUgLV41GWHlopdIx4FCV_F_Y0rrVejGIkA-y8"/>
+</div>
+<!-- Locked Overlay -->
+<div class="absolute inset-0 locked-overlay z-10 flex flex-col items-center justify-center p-6 text-center">
+<div class="w-16 h-16 gold-gradient rounded-full flex items-center justify-center shadow-lg mb-4 border-2 border-white/50">
+<span class="material-symbols-outlined text-on-secondary-fixed text-3xl">lock</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-background mb-2">Paris Bakery</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">Discover the hidden secrets of the finest patisserie in town.</p>
+<!-- Unlock Button -->
+<button class="bg-secondary text-on-primary font-button-text text-button-text px-6 py-3 rounded-full flex items-center gap-2 shadow-[0_4px_0_#752817] active:shadow-[0_0px_0_#752817] active:translate-y-[4px] transition-all">
+                        Unlock with 500
+                        <span class="material-symbols-outlined text-[#D4AF37] text-xl" style="font-variation-settings: 'FILL' 1;">monetization_on</span>
+</button>
+</div>
+<!-- Invisible spacer to maintain card height identical to unlocked cards -->
+<div class="invisible h-48"></div>
+<div class="invisible p-lg">
+<div class="mb-2 h-[60px]"></div>
+<div class="mt-4 h-[36px]"></div>
+</div>
+</article>
+<!-- Padding for bottom nav -->
+<div class="h-8"></div>
+</main>
+<!-- BottomNavBar (Hidden on md and up based on guidance, though instructions say vertical list, we assume mobile-first view) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-gutter pb-safe pt-sm bg-surface-container-low dark:bg-inverse-surface border-t border-outline-variant shadow-[0_-4px_12px_rgba(155,68,48,0.08)] rounded-t-xl pb-[calc(16px+var(--safe-area-bottom))]">
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant px-6 py-2 hover:bg-surface-variant/50 active:scale-90 transition-all duration-200 rounded-lg" href="#">
+<span class="material-symbols-outlined mb-1">home</span>
+<span class="font-label-md text-label-md">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-secondary-container dark:bg-on-secondary-fixed-variant text-on-secondary-container dark:text-secondary-fixed-dim rounded-full px-6 py-2 active:scale-90 transition-all duration-200" href="#">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">map</span>
+<span class="font-label-md text-label-md">Chapters</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant px-6 py-2 hover:bg-surface-variant/50 active:scale-90 transition-all duration-200 rounded-lg" href="#">
+<span class="material-symbols-outlined mb-1">auto_stories</span>
+<span class="font-label-md text-label-md">Collection</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant px-6 py-2 hover:bg-surface-variant/50 active:scale-90 transition-all duration-200 rounded-lg" href="#">
+<span class="material-symbols-outlined mb-1">person</span>
+<span class="font-label-md text-label-md">Profile</span>
+</a>
+</nav>
+<!-- Top Navigation Alternative for Desktop (Hidden on mobile) -->
+<div class="hidden md:flex fixed top-0 right-8 h-[88px] items-center gap-6 z-50">
+<a class="text-on-surface-variant hover:text-secondary font-label-lg text-label-lg flex items-center gap-2" href="#">
+<span class="material-symbols-outlined">home</span> Home
+            </a>
+<a class="text-secondary font-bold font-label-lg text-label-lg flex items-center gap-2 border-b-2 border-secondary pb-1" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">map</span> Chapters
+            </a>
+<a class="text-on-surface-variant hover:text-secondary font-label-lg text-label-lg flex items-center gap-2" href="#">
+<span class="material-symbols-outlined">auto_stories</span> Collection
+            </a>
+<a class="text-on-surface-variant hover:text-secondary font-label-lg text-label-lg flex items-center gap-2" href="#">
+<span class="material-symbols-outlined">person</span> Profile
+            </a>
+</div>
+</div>
+<script>
+        // Simple scroll effect for TopAppBar
+        const topAppBar = document.getElementById('topAppBar');
+        const mainContent = document.querySelector('main');
+        
+        mainContent.addEventListener('scroll', () => {
+            if (mainContent.scrollTop > 10) {
+                topAppBar.classList.add('shadow-md');
+                topAppBar.classList.remove('shadow-sm');
+            } else {
+                topAppBar.classList.add('shadow-sm');
+                topAppBar.classList.remove('shadow-md');
+            }
+        });
+    </script>
+</body></html>

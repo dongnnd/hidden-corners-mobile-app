@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/>
+<title>Grandma's Kitchen - Hidden Corners</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "background": "#fdf8f7",
+                        "tertiary": "#496800",
+                        "surface-tint": "#615e59",
+                        "on-primary-fixed": "#1d1b17",
+                        "on-tertiary-container": "#5b7d11",
+                        "on-surface-variant": "#4a463f",
+                        "inverse-surface": "#31302f",
+                        "surface-container-high": "#ebe7e6",
+                        "error-container": "#ffdad6",
+                        "surface-container": "#f1edec",
+                        "on-secondary-container": "#752817",
+                        "primary-fixed-dim": "#cbc6bf",
+                        "secondary": "#9b4430",
+                        "on-error": "#ffffff",
+                        "secondary-fixed": "#ffdad2",
+                        "secondary-container": "#fd9077",
+                        "on-primary-container": "#76726d",
+                        "primary-container": "#fff9f2",
+                        "on-secondary-fixed-variant": "#7c2d1b",
+                        "tertiary-fixed": "#c8f17a",
+                        "secondary-fixed-dim": "#ffb4a3",
+                        "error": "#ba1a1a",
+                        "tertiary-fixed-dim": "#add461",
+                        "surface-container-lowest": "#ffffff",
+                        "outline-variant": "#ccc6bc",
+                        "surface-container-low": "#f7f3f1",
+                        "on-tertiary-fixed": "#131f00",
+                        "inverse-on-surface": "#f4f0ee",
+                        "tertiary-container": "#f3ffd5",
+                        "surface-bright": "#fdf8f7",
+                        "primary": "#615e59",
+                        "on-primary-fixed-variant": "#494642",
+                        "on-tertiary-fixed-variant": "#364e00",
+                        "primary-fixed": "#e7e2db",
+                        "surface-dim": "#ddd9d8",
+                        "outline": "#7b776e",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-fixed": "#3d0600",
+                        "on-background": "#1c1b1b",
+                        "on-secondary": "#ffffff",
+                        "surface-variant": "#e6e2e0",
+                        "inverse-primary": "#cbc6bf",
+                        "surface-container-highest": "#e6e2e0",
+                        "surface": "#fdf8f7",
+                        "on-surface": "#1c1b1b",
+                        "on-error-container": "#93000a",
+                        "on-primary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xs": "4px",
+                        "unit": "4px",
+                        "safe-area": "20px",
+                        "xl": "32px",
+                        "lg": "24px",
+                        "sm": "8px",
+                        "md": "16px",
+                        "gutter": "16px"
+                    },
+                    "fontFamily": {
+                        "headline-sm": ["Plus Jakarta Sans"],
+                        "button-text": ["Plus Jakarta Sans"],
+                        "label-md": ["Plus Jakarta Sans"],
+                        "label-lg": ["Plus Jakarta Sans"],
+                        "body-md": ["Plus Jakarta Sans"],
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "display-lg": ["Plus Jakarta Sans"],
+                        "headline-md": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "700" }],
+                        "button-text": ["18px", { "lineHeight": "24px", "fontWeight": "800" }],
+                        "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "700" }],
+                        "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "500" }],
+                        "body-lg": ["18px", { "lineHeight": "26px", "fontWeight": "500" }],
+                        "display-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "800" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            -webkit-tap-highlight-color: transparent;
+        }
+        /* Custom scrollbar hiding for cleaner look */
+        ::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scroll {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        
+        .cozy-shadow {
+            box-shadow: 0 4px 12px rgba(139, 94, 60, 0.08);
+        }
+        
+        .level-button {
+            transition: transform 0.1s cubic-bezier(0.4, 0, 0.2, 1);
+            box-shadow: 0 4px 0px rgba(139, 94, 60, 0.2);
+        }
+        .level-button:active {
+            transform: translateY(4px);
+            box-shadow: 0 0px 0px rgba(139, 94, 60, 0.2);
+        }
+        .level-locked {
+            box-shadow: 0 2px 0px rgba(139, 94, 60, 0.1);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen pb-24 font-body-md antialiased selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- TopAppBar -->
+<header class="w-full top-0 sticky bg-background dark:bg-surface-dim shadow-sm shadow-secondary/10 z-40">
+<div class="flex justify-between items-center px-safe py-md w-full">
+<button aria-label="Go back" class="text-secondary dark:text-secondary-fixed-dim hover:opacity-80 transition-opacity active:scale-95 transition-transform flex items-center justify-center w-11 h-11 rounded-full bg-surface-container-low">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">arrow_back</span>
+</button>
+<h1 class="font-headline-md text-headline-md text-secondary dark:text-secondary-fixed-dim font-bold tracking-tight text-center flex-1">Grandma's Kitchen</h1>
+<div class="w-11 h-11"></div> <!-- Spacer for center alignment -->
+</div>
+</header>
+<main class="px-safe pt-md pb-xl max-w-lg mx-auto flex flex-col gap-lg">
+<!-- Header: Smaller Chapter Image -->
+<section class="w-full rounded-2xl overflow-hidden relative h-48 cozy-shadow">
+<img class="w-full h-full object-cover absolute inset-0" data-alt="A cozy, hand-drawn illustration of an inviting, rustic grandmother's kitchen bathed in warm morning sunlight. The scene features wooden cabinets painted in soft sage green, a vintage cast-iron stove, and countertops dusted with flour. Small, charming details like patterned ceramic bowls, a cooling pie on a windowsill, and hanging copper pots add tactile depth. The lighting is soft and ambient, creating a serene, high-quality, 'cozy premium' aesthetic with rich terracottas, warm creams, and earthy brown tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBvqSkARR3u9X9NS3JAARBuZTe0k_7oQlfvvMDX-FdBzskdFgGl6cF6FrYmuNFq2UTHo6tURBYQseF0MB1P1SL6bwLUVZAlzCh45CTPj96hbNlmt9ATIpgv5h3MiVU7eNkMI0vnrNhfPH37isKaNj13NVqmGeyQcEqSkRdtjADESFNzg-sUzvq3iroK-02Xg0Dz3ojDXb34hYST1j2ZQO1Y0L783-yK0suBF4Y2rB2R-nEId2jj2EnZji8GxWGIpIr-8duHorwTmI0"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/80 via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-md w-full flex justify-between items-end">
+<div>
+<span class="font-label-md text-label-md text-primary-container bg-inverse-surface/50 px-2 py-1 rounded-full backdrop-blur-sm">Chapter 3</span>
+</div>
+</div>
+</section>
+<!-- Progress & Mode Toggle -->
+<section class="flex flex-col gap-md bg-surface-container-low rounded-2xl p-md border border-surface-variant">
+<div class="flex justify-between items-center mb-1">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Progress</h2>
+<div class="flex items-center gap-1 bg-surface-container-highest px-3 py-1 rounded-full">
+<span class="material-symbols-outlined text-[#D4AF37] text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-lg text-label-lg text-on-surface-variant">24/30</span>
+</div>
+</div>
+<!-- Progress Bar -->
+<div class="w-full h-3 bg-surface-variant rounded-full overflow-hidden">
+<div class="h-full bg-gradient-to-r from-tertiary to-tertiary-fixed-dim rounded-full transition-all duration-1000 ease-out" style="width: 80%;"></div>
+</div>
+<div class="flex justify-between font-label-md text-label-md text-on-surface-variant px-1 mt-[-4px]">
+<span>80% Completed</span>
+<span>Grandma's Recipe Unlocked at 100%</span>
+</div>
+<hr class="border-outline-variant/30 my-2"/>
+<!-- Mode Toggle -->
+<div class="flex items-center justify-between bg-surface-container rounded-xl p-1">
+<button class="flex-1 py-2 font-label-lg text-label-lg rounded-lg bg-surface-container-lowest text-secondary shadow-sm transition-all text-center">Relax</button>
+<button class="flex-1 py-2 font-label-lg text-label-lg rounded-lg text-on-surface-variant hover:bg-surface-variant/50 transition-all text-center">Challenge</button>
+</div>
+</section>
+<!-- Collection Preview -->
+<section>
+<div class="flex justify-between items-end mb-md">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Collection</h2>
+<span class="font-label-md text-label-md text-on-surface-variant">2/3 Found</span>
+</div>
+<div class="grid grid-cols-3 gap-md">
+<!-- Item 1: Found -->
+<div class="aspect-square bg-surface-container-low rounded-xl border-2 border-[#D4AF37]/30 flex items-center justify-center relative overflow-hidden cozy-shadow">
+<div class="absolute inset-0 bg-gradient-to-br from-surface-container-lowest to-surface-container"></div>
+<img class="w-3/4 h-3/4 object-contain relative z-10 drop-shadow-md" data-alt="A delicate, hand-drawn vector illustration of an antique silver spoon with intricate floral engravings on the handle. The item rests on a soft beige background with a subtle, diffuse drop shadow, giving it a tangible, skeuomorphic quality. The lighting highlights the polished metal against a warm, 'cozy premium' aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5Syg-adpEe4_HgaNHwd6kW0kxeelZ8ad8LNjMIM3ZMKSoMqm8Vec_K9sJC36rGgJbysBE-hq8MceclAm6N4hUysFKioB7QD1JqJGVxZh88b3qUIrebpQY4TfWSgxMNyGolcecErL1CDMkYdwKNCHrNRmKh6k6s0tZGcwoVTJBOwTAvBh9pVgSuNcoTMDRR_SzQOaxAb_A4nWULaPXqbG1EqyFvGMjWSBC9nbjuPwncRUGKVP_lzwOqU84OTqahRe33DXwV44_Lh0"/>
+</div>
+<!-- Item 2: Found -->
+<div class="aspect-square bg-surface-container-low rounded-xl border-2 border-[#D4AF37]/30 flex items-center justify-center relative overflow-hidden cozy-shadow">
+<div class="absolute inset-0 bg-gradient-to-br from-surface-container-lowest to-surface-container"></div>
+<img class="w-3/4 h-3/4 object-contain relative z-10 drop-shadow-md" data-alt="A beautifully illustrated vintage ceramic teacup, painted in creamy white with delicate terracotta rim details. It sits securely on a matching saucer. The illustration style is refined and inviting, with soft ambient shadows grounding the object on a warm, muted background, perfectly aligning with a high-end, relaxing game aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDm90zApdGgfn_2WhWnWYXDl9Wppa7b2QqqTySEpQJCJx_lyHC5z-2Vcp4PzzEHVdu3Hb0HzsrMdemBjKydVt1mAK1Jt8LglwyPnMKrVVwpp9zFSm_qmi_4hGTI3fOJgNKp7MZfJr5u679F-5yg_KFX3ZMrctICm05kCrYUrEetFmFc6bJN1dRLRInFu_frXpT9ih8bQcFdLA3T_WAYyuXBt-87kZSkBwxG48TKeresfrCfaaKSlqFkBACOYr30-470ShUwBX1e9r4"/>
+</div>
+<!-- Item 3: Missing -->
+<div class="aspect-square bg-surface-container-high rounded-xl border-2 border-dashed border-outline-variant flex items-center justify-center opacity-60">
+<span class="material-symbols-outlined text-outline text-4xl">question_mark</span>
+</div>
+</div>
+</section>
+<!-- Level Grid -->
+<section>
+<div class="flex justify-between items-end mb-md">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Levels</h2>
+</div>
+<div class="grid grid-cols-5 gap-sm">
+<!-- Completed Levels (1-8) -->
+<!-- 1 -->
+<button class="level-button aspect-square bg-surface-container-lowest rounded-xl border border-tertiary-fixed-dim/30 flex flex-col items-center justify-center relative">
+<span class="font-label-lg text-label-lg text-on-surface absolute top-1 left-2">1</span>
+<div class="flex gap-0.5 mt-4">
+<span class="material-symbols-outlined text-[#D4AF37] text-[10px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[#D4AF37] text-[10px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[#D4AF37] text-[10px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</button>
+<!-- 2 -->
+<button class="level-button aspect-square bg-surface-container-lowest rounded-xl border border-tertiary-fixed-dim/30 flex flex-col items-center justify-center relative">
+<span class="font-label-lg text-label-lg text-on-surface absolute top-1 left-2">2</span>
+<div class="flex gap-0.5 mt-4">
+<span class="material-symbols-outlined text-[#D4AF37] text-[10px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[#D4AF37] text-[10px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-surface-variant text-[10px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</button>
+<!-- 3 -->
+<button class="level-button aspect-square bg-surface-container-lowest rounded-xl border border-tertiary-fixed-dim/30 flex flex-col items-center justify-center relative">
+<span class="font-label-lg text-label-lg text-on-surface absolute top-1 left-2">3</span>
+<div class="flex gap-0.5 mt-4">
+<span class="material-symbols-outlined text-[#D4AF37] text-[10px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[#D4AF37] text-[10px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[#D4AF37] text-[10px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</button>
+<!-- 4 -->
+<button class="level-button aspect-square bg-surface-container-lowest rounded-xl border border-tertiary-fixed-dim/30 flex flex-col items-center justify-center relative">
+<span class="font-label-lg text-label-lg text-on-surface absolute top-1 left-2">4</span>
+<div class="flex gap-0.5 mt-4">
+<span class="material-symbols-outlined text-[#D4AF37] text-[10px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-surface-variant text-[10px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-surface-variant text-[10px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</button>
+<!-- 5 -->
+<button class="level-button aspect-square bg-surface-container-lowest rounded-xl border border-tertiary-fixed-dim/30 flex flex-col items-center justify-center relative">
+<span class="font-label-lg text-label-lg text-on-surface absolute top-1 left-2">5</span>
+<div class="flex gap-0.5 mt-4">
+<span class="material-symbols-outlined text-[#D4AF37] text-[10px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[#D4AF37] text-[10px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[#D4AF37] text-[10px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</button>
+<!-- 6 -->
+<button class="level-button aspect-square bg-surface-container-lowest rounded-xl border border-tertiary-fixed-dim/30 flex flex-col items-center justify-center relative">
+<span class="font-label-lg text-label-lg text-on-surface absolute top-1 left-2">6</span>
+<div class="flex gap-0.5 mt-4">
+<span class="material-symbols-outlined text-[#D4AF37] text-[10px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[#D4AF37] text-[10px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-surface-variant text-[10px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</button>
+<!-- 7 -->
+<button class="level-button aspect-square bg-surface-container-lowest rounded-xl border border-tertiary-fixed-dim/30 flex flex-col items-center justify-center relative">
+<span class="font-label-lg text-label-lg text-on-surface absolute top-1 left-2">7</span>
+<div class="flex gap-0.5 mt-4">
+<span class="material-symbols-outlined text-[#D4AF37] text-[10px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[#D4AF37] text-[10px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[#D4AF37] text-[10px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</button>
+<!-- 8 -->
+<button class="level-button aspect-square bg-surface-container-lowest rounded-xl border border-tertiary-fixed-dim/30 flex flex-col items-center justify-center relative">
+<span class="font-label-lg text-label-lg text-on-surface absolute top-1 left-2">8</span>
+<div class="flex gap-0.5 mt-4">
+<span class="material-symbols-outlined text-[#D4AF37] text-[10px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[#D4AF37] text-[10px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-surface-variant text-[10px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</button>
+<!-- Current Highlighted Level (9) -->
+<button class="level-button aspect-square bg-secondary rounded-xl border border-secondary flex flex-col items-center justify-center relative scale-105 z-10 shadow-lg shadow-secondary/30 ring-2 ring-secondary-container ring-offset-2 ring-offset-background">
+<span class="font-label-lg text-label-lg text-on-secondary font-bold">9</span>
+<span class="material-symbols-outlined text-on-secondary text-lg mt-1" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</button>
+<!-- Locked Levels (10-15) -->
+<!-- 10 -->
+<div class="level-locked aspect-square bg-surface-container-high/60 rounded-xl flex items-center justify-center relative opacity-70">
+<span class="font-label-md text-label-md text-outline absolute top-1 left-2">10</span>
+<span class="material-symbols-outlined text-outline text-lg">lock</span>
+</div>
+<!-- 11 -->
+<div class="level-locked aspect-square bg-surface-container-high/60 rounded-xl flex items-center justify-center relative opacity-70">
+<span class="font-label-md text-label-md text-outline absolute top-1 left-2">11</span>
+<span class="material-symbols-outlined text-outline text-lg">lock</span>
+</div>
+<!-- 12 -->
+<div class="level-locked aspect-square bg-surface-container-high/60 rounded-xl flex items-center justify-center relative opacity-70">
+<span class="font-label-md text-label-md text-outline absolute top-1 left-2">12</span>
+<span class="material-symbols-outlined text-outline text-lg">lock</span>
+</div>
+<!-- 13 -->
+<div class="level-locked aspect-square bg-surface-container-high/60 rounded-xl flex items-center justify-center relative opacity-70">
+<span class="font-label-md text-label-md text-outline absolute top-1 left-2">13</span>
+<span class="material-symbols-outlined text-outline text-lg">lock</span>
+</div>
+<!-- 14 -->
+<div class="level-locked aspect-square bg-surface-container-high/60 rounded-xl flex items-center justify-center relative opacity-70">
+<span class="font-label-md text-label-md text-outline absolute top-1 left-2">14</span>
+<span class="material-symbols-outlined text-outline text-lg">lock</span>
+</div>
+<!-- 15 -->
+<div class="level-locked aspect-square bg-surface-container-high/60 rounded-xl flex items-center justify-center relative opacity-70">
+<span class="font-label-md text-label-md text-outline absolute top-1 left-2">15</span>
+<span class="material-symbols-outlined text-outline text-lg">lock</span>
+</div>
+</div>
+<div class="mt-lg flex justify-center">
+<button class="bg-secondary text-on-secondary font-button-text text-button-text py-3 px-8 rounded-full level-button flex items-center gap-2 w-full justify-center max-w-xs">
+<span>Play Level 9</span>
+<span class="material-symbols-outlined text-xl" style="font-variation-settings: 'FILL' 1;">play_circle</span>
+</button>
+</div>
+</section>
+</main>
+</body></html>

@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
+<title>Hidden Corners - Profile</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary-container": "#f3ffd5",
+                    "surface-container-lowest": "#ffffff",
+                    "on-error": "#ffffff",
+                    "primary": "#615e59",
+                    "error": "#ba1a1a",
+                    "on-surface-variant": "#4a463f",
+                    "surface": "#fdf8f7",
+                    "on-tertiary-container": "#5b7d11",
+                    "on-secondary-container": "#752817",
+                    "primary-fixed-dim": "#cbc6bf",
+                    "surface-container-low": "#f7f3f1",
+                    "secondary-fixed-dim": "#ffb4a3",
+                    "primary-fixed": "#e7e2db",
+                    "on-primary-container": "#76726d",
+                    "tertiary-fixed": "#c8f17a",
+                    "on-tertiary-fixed": "#131f00",
+                    "on-tertiary": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "surface-container-high": "#ebe7e6",
+                    "outline": "#7b776e",
+                    "on-secondary-fixed": "#3d0600",
+                    "tertiary-fixed-dim": "#add461",
+                    "surface-container": "#f1edec",
+                    "on-surface": "#1c1b1b",
+                    "on-primary-fixed-variant": "#494642",
+                    "background": "#fdf8f7",
+                    "surface-dim": "#ddd9d8",
+                    "surface-container-highest": "#e6e2e0",
+                    "on-secondary": "#ffffff",
+                    "on-tertiary-fixed-variant": "#364e00",
+                    "on-primary-fixed": "#1d1b17",
+                    "inverse-primary": "#cbc6bf",
+                    "on-primary": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "secondary-container": "#fd9077",
+                    "surface-bright": "#fdf8f7",
+                    "tertiary": "#496800",
+                    "on-background": "#1c1b1b",
+                    "inverse-surface": "#31302f",
+                    "surface-tint": "#615e59",
+                    "surface-variant": "#e6e2e0",
+                    "outline-variant": "#ccc6bc",
+                    "secondary": "#9b4430",
+                    "secondary-fixed": "#ffdad2",
+                    "primary-container": "#fff9f2",
+                    "inverse-on-surface": "#f4f0ee",
+                    "on-secondary-fixed-variant": "#7c2d1b"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "safe-area": "20px",
+                    "unit": "4px",
+                    "sm": "8px",
+                    "md": "16px",
+                    "lg": "24px",
+                    "xl": "32px",
+                    "xs": "4px",
+                    "gutter": "16px"
+            },
+            "fontFamily": {
+                    "label-lg": ["Plus Jakarta Sans"],
+                    "button-text": ["Plus Jakarta Sans"],
+                    "headline-sm": ["Plus Jakarta Sans"],
+                    "headline-md": ["Plus Jakarta Sans"],
+                    "label-md": ["Plus Jakarta Sans"],
+                    "display-lg": ["Plus Jakarta Sans"],
+                    "body-md": ["Plus Jakarta Sans"],
+                    "body-lg": ["Plus Jakarta Sans"]
+            },
+            "fontSize": {
+                    "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "700"}],
+                    "button-text": ["18px", {"lineHeight": "24px", "fontWeight": "800"}],
+                    "headline-sm": ["20px", {"lineHeight": "28px", "fontWeight": "700"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                    "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "700"}],
+                    "display-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "500"}],
+                    "body-lg": ["18px", {"lineHeight": "26px", "fontWeight": "500"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .squishy-button:active {
+            transform: scale(0.96) translateY(2px);
+            box-shadow: none;
+        }
+        .custom-shadow {
+            box-shadow: 0 4px 12px -2px rgba(139, 94, 60, 0.15);
+        }
+        .inner-highlight {
+            box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.6);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface flex flex-col min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="bg-background shadow-sm flex justify-between items-center px-gutter py-md w-full sticky top-0 z-40">
+<div class="flex items-center gap-sm">
+<h1 class="font-display-lg text-headline-md text-secondary font-extrabold tracking-tight">Profile</h1>
+</div>
+<div class="flex items-center gap-md">
+<button class="text-primary hover:bg-surface-container-low transition-colors active:scale-95 duration-200 p-unit rounded-full">
+<span class="material-symbols-outlined text-2xl">monetization_on</span>
+</button>
+<button class="text-primary hover:bg-surface-container-low transition-colors active:scale-95 duration-200 p-unit rounded-full">
+<span class="material-symbols-outlined text-2xl">settings</span>
+</button>
+</div>
+</header>
+<main class="flex-grow px-gutter pt-md space-y-lg max-w-md mx-auto w-full">
+<!-- User Summary Card -->
+<section class="bg-surface-container-low rounded-[24px] p-lg custom-shadow inner-highlight flex items-center gap-md relative overflow-hidden">
+<div class="absolute -top-8 -right-8 w-24 h-24 bg-secondary/5 rounded-full blur-xl"></div>
+<div class="relative w-20 h-20 rounded-full border-4 border-surface-container-highest flex-shrink-0 overflow-hidden bg-surface">
+<img class="w-full h-full object-cover" data-alt="A warm and cozy hand-drawn illustration of a young explorer with a soft scarf and a vintage camera. The art style is illustrative and whimsical, featuring a soft color palette of terracotta, warm cream, and forest green. The character has a gentle smile, set against a soft beige background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZGvzmbZPUQnwhd3eA85jUDWocCbPGZPIVYTF1hLImwn6k8Bmxw5J7P8uL5qKmTxfJQ1VKH08MFGBKU7nH48Db-J-UzPIRgW46nDL6TmTZNxzYJzKSCHEpEpVKkjKUH0fEf7Ezh-iVsr0zFn71waA56pNAd1fWk6nrl1dNKl1hxWbgibyJX6mV-uwRoZczydTy93bnKi4cYQl9bOo0nzzgYYP20o9o7zlhU5QKjXlX_VrlQxENXOzZwLR2_79Ikhf5uFAWGbpAjvg"/>
+</div>
+<div class="flex flex-col">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Cozy Explorer</h2>
+<p class="font-body-md text-on-surface-variant">Level 12 • Memory Hunter</p>
+<button class="mt-xs text-secondary font-label-lg flex items-center gap-unit active:opacity-70">
+                    Edit Profile <span class="material-symbols-outlined text-sm">edit</span>
+</button>
+</div>
+</section>
+<!-- Stats Grid -->
+<section class="grid grid-cols-2 gap-md">
+<!-- Stars -->
+<div class="bg-surface-container rounded-xl p-md flex items-center gap-sm inner-highlight">
+<div class="w-10 h-10 rounded-full bg-secondary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-on-secondary-fixed-variant" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<div>
+<p class="font-label-md text-on-surface-variant uppercase tracking-wider">Stars</p>
+<p class="font-headline-sm text-on-surface">124</p>
+</div>
+</div>
+<!-- Coins -->
+<div class="bg-surface-container rounded-xl p-md flex items-center gap-sm inner-highlight">
+<div class="w-10 h-10 rounded-full bg-[#fce4ec] flex items-center justify-center">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">monetization_on</span>
+</div>
+<div>
+<p class="font-label-md text-on-surface-variant uppercase tracking-wider">Coins</p>
+<p class="font-headline-sm text-on-surface">1,240</p>
+</div>
+</div>
+<!-- Objects -->
+<div class="bg-surface-container rounded-xl p-md flex items-center gap-sm inner-highlight">
+<div class="w-10 h-10 rounded-full bg-secondary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-on-secondary-fixed-variant">search_check</span>
+</div>
+<div>
+<p class="font-label-md text-on-surface-variant uppercase tracking-wider">Found</p>
+<p class="font-headline-sm text-on-surface">386</p>
+</div>
+</div>
+<!-- Chapters -->
+<div class="bg-surface-container rounded-xl p-md flex items-center gap-sm inner-highlight">
+<div class="w-10 h-10 rounded-full bg-tertiary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-on-tertiary-fixed-variant" style="font-variation-settings: 'FILL' 1;">auto_stories</span>
+</div>
+<div>
+<p class="font-label-md text-on-surface-variant uppercase tracking-wider">Done</p>
+<p class="font-headline-sm text-on-surface">4</p>
+</div>
+</div>
+</section>
+<!-- Progress Bar -->
+<section class="bg-surface-container-low rounded-2xl p-md custom-shadow">
+<div class="flex justify-between items-center mb-sm">
+<div class="flex items-center gap-sm">
+<div class="w-8 h-8 rounded-lg bg-tertiary text-white flex items-center justify-center font-bold text-sm">12</div>
+<span class="font-label-lg text-on-surface">Explorer Progress</span>
+</div>
+<span class="font-label-md text-on-surface-variant">320 XP to Level 13</span>
+</div>
+<div class="w-full bg-surface-container-highest h-3 rounded-full overflow-hidden">
+<div class="bg-gradient-to-r from-tertiary to-tertiary-fixed-dim h-full w-[65%] rounded-full"></div>
+</div>
+</section>
+<!-- Daily Streak -->
+<section class="bg-surface-container-low rounded-2xl p-md custom-shadow">
+<div class="flex justify-between items-center mb-md">
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">local_fire_department</span>
+<h3 class="font-headline-sm text-headline-sm">7 Day Streak</h3>
+</div>
+<button class="bg-secondary text-white px-md py-unit rounded-full font-label-md squishy-button shadow-md">Claim Reward</button>
+</div>
+<div class="flex justify-between items-center px-sm">
+<!-- Days 1-6 -->
+<div class="flex flex-col items-center gap-xs">
+<div class="w-8 h-8 rounded-full bg-tertiary flex items-center justify-center text-white">
+<span class="material-symbols-outlined text-lg">check</span>
+</div>
+<span class="font-label-md text-on-surface-variant">1</span>
+</div>
+<div class="flex flex-col items-center gap-xs">
+<div class="w-8 h-8 rounded-full bg-tertiary flex items-center justify-center text-white">
+<span class="material-symbols-outlined text-lg">check</span>
+</div>
+<span class="font-label-md text-on-surface-variant">2</span>
+</div>
+<div class="flex flex-col items-center gap-xs">
+<div class="w-8 h-8 rounded-full bg-tertiary flex items-center justify-center text-white">
+<span class="material-symbols-outlined text-lg">check</span>
+</div>
+<span class="font-label-md text-on-surface-variant">3</span>
+</div>
+<div class="flex flex-col items-center gap-xs">
+<div class="w-8 h-8 rounded-full bg-tertiary flex items-center justify-center text-white">
+<span class="material-symbols-outlined text-lg">check</span>
+</div>
+<span class="font-label-md text-on-surface-variant">4</span>
+</div>
+<div class="flex flex-col items-center gap-xs">
+<div class="w-8 h-8 rounded-full bg-tertiary flex items-center justify-center text-white">
+<span class="material-symbols-outlined text-lg">check</span>
+</div>
+<span class="font-label-md text-on-surface-variant">5</span>
+</div>
+<div class="flex flex-col items-center gap-xs">
+<div class="w-8 h-8 rounded-full bg-tertiary flex items-center justify-center text-white">
+<span class="material-symbols-outlined text-lg">check</span>
+</div>
+<span class="font-label-md text-on-surface-variant">6</span>
+</div>
+<!-- Day 7 -->
+<div class="flex flex-col items-center gap-xs">
+<div class="w-10 h-10 rounded-full bg-secondary-container border-2 border-secondary flex items-center justify-center text-on-secondary-container animate-pulse shadow-md">
+<span class="material-symbols-outlined text-xl" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="font-label-lg text-secondary font-bold">7</span>
+</div>
+</div>
+</section>
+<!-- Collection Book -->
+<section class="bg-surface-container-low rounded-[24px] p-lg custom-shadow border-l-8 border-secondary/20">
+<div class="flex justify-between items-end mb-md">
+<div>
+<h3 class="font-headline-sm text-headline-sm">Collection Book</h3>
+<p class="font-body-md text-on-surface-variant">42 / 180 memories collected</p>
+</div>
+<button class="text-secondary font-label-lg active:opacity-70">View All</button>
+</div>
+<div class="grid grid-cols-5 gap-sm">
+<!-- Unlocked -->
+<div class="aspect-square bg-surface rounded-lg inner-highlight flex items-center justify-center p-unit">
+<img class="w-full h-full object-contain" data-alt="A small, cozy watercolor illustration of a vintage brass key on a soft white background. Detailed textures and warm metallic colors, following a high-end stationery aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAERoTEIQYs2xAcDWoL_YxaGmq10L_0QbwqH3Kthn0Dnl375b5Ms-Zn6IbOgNLESxkyXMls-TbPhL1AVuCAFTGxIY1iaHGGQsMYMB9R84xEwuDW7Dh-H5Bo9wVZ3pF6GMzUeiimrVuNCA2iyGzPAznTuWFeIFd2Dxq14twTIRksgimlldDbKdEb96eigSmGzTOuOM9eVodZgo72h3opRoZ-VzRQFf4NiZkuPKYjQZV1qAOseRJr1aDOFYpcWD16FRqpaMkGAPONLPU"/>
+</div>
+<div class="aspect-square bg-surface rounded-lg inner-highlight flex items-center justify-center p-unit">
+<img class="w-full h-full object-contain" data-alt="A charming watercolor drawing of a tiny potted succulent plant in a terracotta pot. Soft greens and warm earthy tones with delicate brushstrokes, minimalist cozy aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDy2j9hgiSNgY_vrBZtT0rhG0A3fKRRaMqlKL-slcI64YOhwSbkkQoUQigsrxP3Y-PBb4CHKOflkaL6e2tl5VZE_Se-TDulo0TGKon16eQ8KeGx1hAHrR_WpvfJuu1PFf4xVpyIbrHkjLp2qyxaLSJDHzIeo0kIAopTCrMuufIYaGLfd-DwMN8ZechJTVbzoN80RXBcBSAkvPz6HVHTopJeeN-kRwLIOB8y7ysnSpZ8QZwn1WS4zPzMFBEfFEBjcNojQMftYVnGZm8"/>
+</div>
+<div class="aspect-square bg-surface rounded-lg inner-highlight flex items-center justify-center p-unit">
+<img class="w-full h-full object-contain" data-alt="A miniature illustrative icon of a warm cup of coffee with steam in a hand-crafted ceramic mug. Warm browns and soft textures, high-quality meditative game art style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC6j-wf8PnxzePUCGx8wJjH_9kC4a4wLAS1SWBNSiXokDXlj20mHEQFWCWgyZJsePKkziEVhrz5F_9F7TQWKuqAgZ9JUUs112MqKIFte8L-b9jQjXmQ9qOAj_2o-Oof4D-F3a2K1KFfwsroXaclSV2SaPPHPOhs5Y-mWep0TTsFuSH4qfbl9s7l5VMoBuerxDC93ucvOO8ShTV-SqwVYwDux10WTcScYC16heDTYERR2nmfccpZXpBtpw1RNiN2yRLAdvb_q2aVdSs"/>
+</div>
+<!-- Locked -->
+<div class="aspect-square bg-surface-container-highest/50 rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined text-outline-variant">lock</span>
+</div>
+<div class="aspect-square bg-surface-container-highest/50 rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined text-outline-variant">lock</span>
+</div>
+</div>
+</section>
+<!-- Achievements -->
+<section class="space-y-sm">
+<div class="flex justify-between items-center mb-xs">
+<h3 class="font-headline-sm text-headline-sm">Achievements</h3>
+<button class="text-secondary font-label-lg">See All</button>
+</div>
+<div class="space-y-sm">
+<div class="bg-surface-container rounded-xl p-md flex items-center justify-between">
+<div class="flex items-center gap-md">
+<div class="w-12 h-12 bg-secondary-fixed rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-on-secondary-fixed-variant" style="font-variation-settings: 'FILL' 1;">military_tech</span>
+</div>
+<div>
+<p class="font-label-lg text-on-surface">First 100 Objects</p>
+<p class="font-label-md text-on-surface-variant">Completed on Oct 24</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-tertiary">check_circle</span>
+</div>
+<div class="bg-surface-container rounded-xl p-md flex items-center justify-between">
+<div class="flex items-center gap-md">
+<div class="w-12 h-12 bg-secondary-fixed rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-on-secondary-fixed-variant" style="font-variation-settings: 'FILL' 1;">coffee</span>
+</div>
+<div>
+<p class="font-label-lg text-on-surface">Coffee Shop Master</p>
+<p class="font-label-md text-on-surface-variant">Completed on Oct 28</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-tertiary">check_circle</span>
+</div>
+<div class="bg-surface-container rounded-xl p-md flex items-center justify-between opacity-60">
+<div class="flex items-center gap-md">
+<div class="w-12 h-12 bg-surface-container-highest rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-outline-variant">schedule</span>
+</div>
+<div>
+<p class="font-label-lg text-on-surface">7-Day Streak</p>
+<p class="font-label-md text-on-surface-variant">Progress: 6 / 7</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Premium Upgrade Card -->
+<section class="bg-gradient-to-br from-secondary to-on-secondary-fixed-variant rounded-[24px] p-lg text-white relative overflow-hidden custom-shadow">
+<div class="absolute top-0 right-0 p-lg opacity-20 pointer-events-none">
+<span class="material-symbols-outlined text-8xl">verified</span>
+</div>
+<div class="relative z-10 space-y-md">
+<div>
+<h3 class="font-headline-md text-headline-md font-extrabold">Play without interruptions</h3>
+<p class="font-body-md opacity-90">Remove all ads, get daily bonus hints, and unlock exclusive chapters.</p>
+</div>
+<button class="bg-secondary-fixed text-on-secondary-fixed px-xl py-md rounded-full font-button-text squishy-button shadow-lg w-full">
+                    Upgrade to Premium
+                </button>
+</div>
+</section>
+<!-- Menu List -->
+<nav class="bg-surface-container-low rounded-2xl overflow-hidden custom-shadow">
+<a class="flex items-center justify-between p-md border-b border-outline-variant/30 hover:bg-surface-container transition-colors active:bg-surface-container-high" href="#">
+<div class="flex items-center gap-md">
+<span class="material-symbols-outlined text-primary">settings_applications</span>
+<span class="font-body-lg">Settings</span>
+</div>
+<span class="material-symbols-outlined text-outline-variant">chevron_right</span>
+</a>
+<a class="flex items-center justify-between p-md border-b border-outline-variant/30 hover:bg-surface-container transition-colors active:bg-surface-container-high" href="#">
+<div class="flex items-center gap-md">
+<span class="material-symbols-outlined text-primary">language</span>
+<span class="font-body-lg">Language</span>
+</div>
+<div class="flex items-center gap-xs">
+<span class="font-label-lg text-on-surface-variant">English</span>
+<span class="material-symbols-outlined text-outline-variant">chevron_right</span>
+</div>
+</a>
+<a class="flex items-center justify-between p-md border-b border-outline-variant/30 hover:bg-surface-container transition-colors active:bg-surface-container-high" href="#">
+<div class="flex items-center gap-md">
+<span class="material-symbols-outlined text-primary">notifications_active</span>
+<span class="font-body-lg">Notifications</span>
+</div>
+<span class="material-symbols-outlined text-outline-variant">chevron_right</span>
+</a>
+<a class="flex items-center justify-between p-md border-b border-outline-variant/30 hover:bg-surface-container transition-colors active:bg-surface-container-high" href="#">
+<div class="flex items-center gap-md">
+<span class="material-symbols-outlined text-primary">restore</span>
+<span class="font-body-lg">Restore Purchase</span>
+</div>
+<span class="material-symbols-outlined text-outline-variant">chevron_right</span>
+</a>
+<a class="flex items-center justify-between p-md hover:bg-surface-container transition-colors active:bg-surface-container-high" href="#">
+<div class="flex items-center gap-md">
+<span class="material-symbols-outlined text-primary">help</span>
+<span class="font-body-lg">Help &amp; Support</span>
+</div>
+<span class="material-symbols-outlined text-outline-variant">chevron_right</span>
+</a>
+</nav>
+<!-- Footer -->
+<footer class="text-center py-xl space-y-unit opacity-40">
+<p class="font-label-lg">Hidden Corners v1.0.0</p>
+<p class="font-label-md italic">Made with cozy little moments</p>
+</footer>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-sm pb-safe pt-sm bg-surface-container-low border-t border-outline-variant shadow-lg rounded-t-xl">
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-high transition-all active:scale-90 duration-150 p-sm rounded-xl" href="#">
+<span class="material-symbols-outlined text-2xl">home</span>
+<span class="font-label-md text-label-md">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-high transition-all active:scale-90 duration-150 p-sm rounded-xl" href="#">
+<span class="material-symbols-outlined text-2xl">auto_stories</span>
+<span class="font-label-md text-label-md">Chapters</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-high transition-all active:scale-90 duration-150 p-sm rounded-xl" href="#">
+<span class="material-symbols-outlined text-2xl">grid_view</span>
+<span class="font-label-md text-label-md">Collection</span>
+</a>
+<!-- Active Tab: Profile -->
+<a class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-full px-lg py-unit active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 1;">person</span>
+<span class="font-label-md text-label-md">Profile</span>
+</a>
+</nav>
+</body></html>

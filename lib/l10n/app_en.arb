@@ -1,0 +1,113 @@
+{
+  "appName": "Hidden Corners",
+  "startupTitle": "Opening cozy corners",
+  "startupSubtitle": "Restoring your explorer profile and preparing hidden-object chapters.",
+  "loginTitle": "Start exploring",
+  "loginSubtitle": "Enter the demo player profile to preview the Hidden Corners game shell.",
+  "emailLabel": "Email",
+  "passwordLabel": "Password",
+  "signIn": "Sign in",
+  "invalidEmail": "Enter a valid email address.",
+  "invalidPassword": "Password must be at least 8 characters.",
+  "demoCredentialsTitle": "Demo credentials",
+  "demoCredentialsBody": "Use {email} / {password} to enter the cozy demo.",
+  "@demoCredentialsBody": {
+    "placeholders": {
+      "email": {},
+      "password": {}
+    }
+  },
+  "unauthorizedError": "Those credentials do not match the demo explorer.",
+  "networkError": "The request could not be completed. Please try again.",
+  "storageError": "Something went wrong while reading local data.",
+  "firebaseError": "Firebase is not ready for this environment yet.",
+  "unknownError": "Something unexpected happened.",
+  "homeTitle": "Hidden Corners",
+  "homeSubtitle": "Explore cozy scenes, find hidden objects, and collect little memories.",
+  "signedInAs": "Signed in as {name}",
+  "@signedInAs": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "currentFlavor": "Current flavor",
+  "currentApiUrl": "API base URL",
+  "currentFirebaseState": "Firebase mode",
+  "firebaseDisabled": "Disabled until real project config is added",
+  "signOut": "Sign out",
+  "sampleChecklistTitle": "Game foundation",
+  "sampleChecklistBody": "Home, chapters, collection, profile, auth shell, Riverpod, Go Router, Dio, secure storage, flavors, and localization.",
+  "onboardingSkip": "Skip",
+  "onboardingNext": "Next",
+  "onboardingStartPlaying": "Start Playing",
+  "onboardingExploreTitle": "Explore cozy hidden worlds",
+  "onboardingExploreBody": "Find hidden objects in beautifully illustrated scenes from around the world.",
+  "onboardingModesTitle": "Relax or challenge yourself",
+  "onboardingModesBody": "Play in Relax Mode for calm discovery or Challenge Mode for a faster puzzle experience.",
+  "onboardingCollectTitle": "Collect memories and unlock chapters",
+  "onboardingCollectBody": "Earn stars, collect charming objects, and unlock new cozy locations.",
+  "onboardingRelaxModeLabel": "RELAX MODE",
+  "onboardingChallengeModeLabel": "CHALLENGE",
+  "navHome": "Home",
+  "navChapters": "Chapters",
+  "navCollection": "Collection",
+  "navProfile": "Profile",
+  "homeContinuePlaying": "Continue Playing",
+  "homePlay": "Play",
+  "homeObjectsFound": "Objects Found",
+  "homeLevelBadge": "Level {level}",
+  "@homeLevelBadge": {
+    "placeholders": {
+      "level": {
+        "type": "int"
+      }
+    }
+  },
+  "homeCoffeeShopTitle": "Coffee Shop",
+  "homeTodaysGoal": "Today's Goal",
+  "homeFindObjectsToday": "Find 15 objects today",
+  "homeProgress": "Progress",
+  "homeProgressValue": "{current}/{total}",
+  "@homeProgressValue": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "homeRewardCoins": "+{amount}",
+  "@homeRewardCoins": {
+    "placeholders": {
+      "amount": {
+        "type": "int"
+      }
+    }
+  },
+  "homeDailyChallenge": "Daily Challenge",
+  "homeFindBlueTeacups": "Find 5 Blue Teacups",
+  "homePlayDaily": "Play Daily",
+  "homeStreakReward": "Streak Reward",
+  "homeStreakDay": "Day {day}",
+  "@homeStreakDay": {
+    "placeholders": {
+      "day": {
+        "type": "int"
+      }
+    }
+  },
+  "homeFeaturedChapter": "Featured Chapter",
+  "homeParisBakeryTitle": "Paris Bakery",
+  "homeUnlock": "Unlock",
+  "homeUnlockCost": "{amount}",
+  "@homeUnlockCost": {
+    "placeholders": {
+      "amount": {
+        "type": "int"
+      }
+    }
+  },
+  "homeSettingsTooltip": "Settings"
+}
